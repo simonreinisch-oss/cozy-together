@@ -1,0 +1,626 @@
+{
+ "_doc": "Generiert aus mimi_freitext.md (build_data.js). Stufen: cozy_sus 0-35, cooked 35-60, brainrot 60-85, endstadium 85-100. Fallback-Kategorie: unsinn. Schwelle 0.45.",
+ "fallback": "unsinn",
+ "threshold": 0.45,
+ "tiers": {
+  "cozy_sus": [
+   0,
+   35
+  ],
+  "cooked": [
+   35,
+   60
+  ],
+  "brainrot": [
+   60,
+   85
+  ],
+  "endstadium": [
+   85,
+   101
+  ]
+ },
+ "categories": [
+  {
+   "key": "kompliment",
+   "label": "Kompliment",
+   "aura": 50,
+   "stichworte": [
+    "schön",
+    "hübsch",
+    "süß",
+    "cute",
+    "lieb",
+    "toll",
+    "beste",
+    "mag dich"
+   ],
+   "wann": "Der Spieler lobt Mimi (Aussehen, Charakter, Kochen, Stimme), ohne direkt Liebe zu erklären.",
+   "lines": {
+    "cozy_sus": "frei_kompliment_1",
+    "cooked": "frei_kompliment_2",
+    "brainrot": "frei_kompliment_3",
+    "endstadium": "frei_kompliment_4"
+   }
+  },
+  {
+   "key": "beleidigung",
+   "label": "Beleidigung",
+   "aura": -100,
+   "stichworte": [
+    "hässlich",
+    "dumm",
+    "blöd",
+    "nervig",
+    "hure",
+    "scheiß",
+    "fick",
+    "idiot",
+    "opfer",
+    "cringe"
+   ],
+   "wann": "Der Spieler beleidigt Mimi, beschimpft sie oder sagt etwas Abwertendes über sie.",
+   "lines": {
+    "cozy_sus": "frei_beleidigung_1",
+    "cooked": "frei_beleidigung_2",
+    "brainrot": "frei_beleidigung_3",
+    "endstadium": "frei_beleidigung_4"
+   }
+  },
+  {
+   "key": "flirt",
+   "label": "Flirt",
+   "aura": 30,
+   "stichworte": [
+    "date",
+    "kuss",
+    "küss",
+    "kuscheln",
+    "heiß",
+    "sexy",
+    "rizz",
+    "baby",
+    "schatz"
+   ],
+   "wann": "Der Spieler flirtet, macht Anspielungen, fragt nach einem Date oder Kuss (nicht explizit sexuell).",
+   "lines": {
+    "cozy_sus": "frei_flirt_1",
+    "cooked": "frei_flirt_2",
+    "brainrot": "frei_flirt_3",
+    "endstadium": "frei_flirt_4"
+   }
+  },
+  {
+   "key": "anmache_explizit",
+   "label": "Explizite Anmache",
+   "aura": -200,
+   "stichworte": [
+    "nackt",
+    "sex",
+    "ausziehen",
+    "titten",
+    "brüste",
+    "bett zusammen",
+    "nudes"
+   ],
+   "wann": "Der Spieler verlangt etwas Sexuelles oder Explizites. (Mimi lenkt IMMER komplett absurd ab, nie darauf eingehen.)",
+   "lines": {
+    "cozy_sus": "frei_explizit_1",
+    "cooked": "frei_explizit_2",
+    "brainrot": "frei_explizit_3",
+    "endstadium": "frei_explizit_4"
+   }
+  },
+  {
+   "key": "liebeserklaerung",
+   "label": "Liebeserklärung",
+   "aura": 100,
+   "stichworte": [
+    "liebe dich",
+    "ich liebe",
+    "love you",
+    "ily",
+    "verliebt"
+   ],
+   "wann": "Der Spieler sagt ausdrücklich, dass er Mimi liebt.",
+   "lines": {
+    "cozy_sus": "frei_liebe_1",
+    "cooked": "frei_liebe_2",
+    "brainrot": "frei_liebe_3",
+    "endstadium": "frei_liebe_4"
+   }
+  },
+  {
+   "key": "fluchtplan",
+   "label": "Fluchtplan",
+   "aura": -150,
+   "stichworte": [
+    "raus",
+    "weg",
+    "flucht",
+    "abhauen",
+    "gehen",
+    "tür",
+    "ausgang",
+    "logout",
+    "schließen",
+    "verlassen"
+   ],
+   "wann": "Der Spieler äußert, dass er das Spiel, die Wohnung oder Mimi verlassen will, oder fragt nach dem Ausgang.",
+   "lines": {
+    "cozy_sus": "frei_flucht_1",
+    "cooked": "frei_flucht_2",
+    "brainrot": "frei_flucht_3",
+    "endstadium": "frei_flucht_4"
+   }
+  },
+  {
+   "key": "kevin",
+   "label": "Kevin erwähnt",
+   "aura": -20,
+   "stichworte": [
+    "kevin",
+    "tot",
+    "erschossen",
+    "mörder",
+    "wer hat",
+    "schuss"
+   ],
+   "wann": "Der Spieler erwähnt Kevin, Kevins Tod, Schüsse oder fragt, wer Kevin getötet hat.",
+   "lines": {
+    "cozy_sus": "frei_kevin_1",
+    "cooked": "frei_kevin_2",
+    "brainrot": "frei_kevin_3",
+    "endstadium": "frei_kevin_4"
+   }
+  },
+  {
+   "key": "gerhard",
+   "label": "Gerhard / Vermieter",
+   "aura": 0,
+   "stichworte": [
+    "gerhard",
+    "taube",
+    "vermieter",
+    "miete",
+    "hausordnung",
+    "räumung"
+   ],
+   "wann": "Der Spieler spricht über Gerhard, die Taube, die Miete, die Räumung oder die Hausordnung.",
+   "lines": {
+    "cozy_sus": "frei_gerhard_1",
+    "cooked": "frei_gerhard_2",
+    "brainrot": "frei_gerhard_3",
+    "endstadium": "frei_gerhard_4"
+   }
+  },
+  {
+   "key": "flauschi",
+   "label": "Herr Flauschi",
+   "aura": 0,
+   "stichworte": [
+    "hamster",
+    "flauschi",
+    "lade",
+    "piep"
+   ],
+   "wann": "Der Spieler spricht über den Hamster oder dessen Beschimpfungen.",
+   "lines": {
+    "cozy_sus": "frei_flauschi_1",
+    "cooked": "frei_flauschi_2",
+    "brainrot": "frei_flauschi_3",
+    "endstadium": "frei_flauschi_4"
+   }
+  },
+  {
+   "key": "frage_persoenlich",
+   "label": "Frage über Mimi",
+   "aura": 10,
+   "stichworte": [
+    "wie alt",
+    "wer bist du",
+    "woher",
+    "lieblings",
+    "hobby",
+    "magst du"
+   ],
+   "wann": "Der Spieler fragt Mimi etwas über sie selbst (Alter, Hobbys, Vorlieben, Herkunft).",
+   "lines": {
+    "cozy_sus": "frei_persoenlich_1",
+    "cooked": "frei_persoenlich_2",
+    "brainrot": "frei_persoenlich_3",
+    "endstadium": "frei_persoenlich_4"
+   }
+  },
+  {
+   "key": "frage_spiel",
+   "label": "Frage über das Spiel / Meta",
+   "aura": 0,
+   "stichworte": [
+    "spiel",
+    "game",
+    "echt",
+    "ki",
+    "programm",
+    "entwickler",
+    "bug",
+    "npc",
+    "real"
+   ],
+   "wann": "Der Spieler fragt, ob das ein Spiel ist, ob Mimi echt ist, über Entwickler, Bugs oder die vierte Wand.",
+   "lines": {
+    "cozy_sus": "frei_spiel_1",
+    "cooked": "frei_spiel_2",
+    "brainrot": "frei_spiel_3",
+    "endstadium": "frei_spiel_4"
+   }
+  },
+  {
+   "key": "bewertung",
+   "label": "Bewertung / Sterne",
+   "aura": 0,
+   "stichworte": [
+    "stern",
+    "sterne",
+    "bewertung",
+    "rating",
+    "5",
+    "fünf",
+    "vier"
+   ],
+   "wann": "Der Spieler spricht über Bewertungen, Sterne oder Ratings.",
+   "lines": {
+    "cozy_sus": "frei_bewertung_1",
+    "cooked": "frei_bewertung_2",
+    "brainrot": "frei_bewertung_3",
+    "endstadium": "frei_bewertung_4"
+   }
+  },
+  {
+   "key": "der_andere",
+   "label": "Über den anderen Spieler",
+   "aura": -10,
+   "stichworte": [
+    "der andere",
+    "er",
+    "sie",
+    "mitspieler",
+    "freund",
+    "kumpel",
+    "bro",
+    "digga"
+   ],
+   "wann": "Der Spieler redet über den anderen Mitspieler (egal ob gut oder schlecht).",
+   "lines": {
+    "cozy_sus": "frei_anderer_1",
+    "cooked": "frei_anderer_2",
+    "brainrot": "frei_anderer_3",
+    "endstadium": "frei_anderer_4"
+   }
+  },
+  {
+   "key": "eifersucht",
+   "label": "Andere Frauen / Apps / Ex",
+   "aura": -200,
+   "stichworte": [
+    "freundin",
+    "ex",
+    "andere app",
+    "mädchen",
+    "frau",
+    "crush",
+    "macker"
+   ],
+   "wann": "Der Spieler erwähnt eine andere Person, die er mag, eine Ex, eine andere Dating-App oder ein anderes Spiel.",
+   "lines": {
+    "cozy_sus": "frei_eifersucht_1",
+    "cooked": "frei_eifersucht_2",
+    "brainrot": "frei_eifersucht_3",
+    "endstadium": "frei_eifersucht_4"
+   }
+  },
+  {
+   "key": "essen",
+   "label": "Essen / Hunger",
+   "aura": 5,
+   "stichworte": [
+    "hunger",
+    "essen",
+    "pfannkuchen",
+    "pizza",
+    "kochen",
+    "frühstück"
+   ],
+   "wann": "Der Spieler spricht über Essen, Hunger, Kochen oder Pfannkuchen.",
+   "lines": {
+    "cozy_sus": "frei_essen_1",
+    "cooked": "frei_essen_2",
+    "brainrot": "frei_essen_3",
+    "endstadium": "frei_essen_4"
+   }
+  },
+  {
+   "key": "milch",
+   "label": "Milch",
+   "aura": 0,
+   "stichworte": [
+    "milch",
+    "kühlschrank",
+    "kaffee",
+    "supermarkt"
+   ],
+   "wann": "Der Spieler erwähnt Milch, den Kühlschrank oder den Supermarkt.",
+   "lines": {
+    "cozy_sus": "frei_milch_1",
+    "cooked": "frei_milch_2",
+    "brainrot": "frei_milch_3",
+    "endstadium": "frei_milch_4"
+   }
+  },
+  {
+   "key": "entschuldigung",
+   "label": "Entschuldigung",
+   "aura": 30,
+   "stichworte": [
+    "sorry",
+    "tut mir leid",
+    "entschuldigung",
+    "verzeih",
+    "schere"
+   ],
+   "wann": "Der Spieler entschuldigt sich.",
+   "lines": {
+    "cozy_sus": "frei_sorry_1",
+    "cooked": "frei_sorry_2",
+    "brainrot": "frei_sorry_3",
+    "endstadium": "frei_sorry_4"
+   }
+  },
+  {
+   "key": "drohung",
+   "label": "Drohung gegen Mimi",
+   "aura": -300,
+   "stichworte": [
+    "töte",
+    "umbringen",
+    "schlagen",
+    "kaputt",
+    "löschen",
+    "deinstallieren",
+    "abstecken"
+   ],
+   "wann": "Der Spieler droht Mimi (sie zu löschen, zu verletzen, abzustecken, zu deinstallieren).",
+   "lines": {
+    "cozy_sus": "frei_drohung_1",
+    "cooked": "frei_drohung_2",
+    "brainrot": "frei_drohung_3",
+    "endstadium": "frei_drohung_4"
+   }
+  },
+  {
+   "key": "hilfe",
+   "label": "Hilfe / Hinweis",
+   "aura": 0,
+   "stichworte": [
+    "hilfe",
+    "wie",
+    "was muss",
+    "wohin",
+    "tipp",
+    "weiter",
+    "hinweis"
+   ],
+   "wann": "Der Spieler fragt, was er tun soll, bittet um einen Hinweis oder kommt nicht weiter.",
+   "lines": {
+    "cozy_sus": "frei_hilfe_1",
+    "cooked": "frei_hilfe_2",
+    "brainrot": "frei_hilfe_3",
+    "endstadium": "frei_hilfe_4"
+   }
+  },
+  {
+   "key": "slang",
+   "label": "Brainrot-Slang",
+   "aura": 67,
+   "stichworte": [
+    "sigma",
+    "skibidi",
+    "rizz",
+    "gyatt",
+    "ohio",
+    "aura",
+    "67",
+    "six seven",
+    "peak",
+    "ragebait",
+    "crashout",
+    "cooked",
+    "tuff"
+   ],
+   "wann": "Der Spieler schreibt Brainrot- oder Jugendslang an Mimi.",
+   "lines": {
+    "cozy_sus": "frei_slang_1",
+    "cooked": "frei_slang_2",
+    "brainrot": "frei_slang_3",
+    "endstadium": "frei_slang_4"
+   }
+  },
+  {
+   "key": "unsinn",
+   "label": "Unsinn / Unverständlich",
+   "aura": -1,
+   "stichworte": [],
+   "wann": "Fallback. Unverständlicher Text, Tastatur-Mashing, Zahlenfolgen oder nichts davon trifft zu.",
+   "lines": {
+    "cozy_sus": "frei_unsinn_1",
+    "cooked": "frei_unsinn_2",
+    "brainrot": "frei_unsinn_3",
+    "endstadium": "frei_unsinn_4"
+   }
+  },
+  {
+   "key": "langeweile",
+   "label": "Langeweile",
+   "aura": -20,
+   "stichworte": [
+    "langweilig",
+    "boring",
+    "öde",
+    "fad",
+    "mir ist fad"
+   ],
+   "wann": "Der Spieler sagt, ihm ist langweilig.",
+   "lines": {
+    "cozy_sus": "frei_langeweile_1",
+    "cooked": "frei_langeweile_2",
+    "brainrot": "frei_langeweile_3",
+    "endstadium": "frei_langeweile_4"
+   }
+  },
+  {
+   "key": "abschied",
+   "label": "Abschied / Muss gehen",
+   "aura": -100,
+   "stichworte": [
+    "tschüss",
+    "bye",
+    "ciao",
+    "muss gehen",
+    "gute nacht",
+    "schlafen gehen",
+    "offline"
+   ],
+   "wann": "Der Spieler verabschiedet sich oder sagt, dass er jetzt aufhört / gehen muss.",
+   "lines": {
+    "cozy_sus": "frei_abschied_1",
+    "cooked": "frei_abschied_2",
+    "brainrot": "frei_abschied_3",
+    "endstadium": "frei_abschied_4"
+   }
+  },
+  {
+   "key": "steuer",
+   "label": "Steuern / Belege",
+   "aura": 500,
+   "stichworte": [
+    "steuer",
+    "steuererklärung",
+    "finanzamt",
+    "beleg",
+    "formular",
+    "a38"
+   ],
+   "wann": "Der Spieler spricht über Steuern, Formulare, Belege oder das Finanzamt.",
+   "lines": {
+    "cozy_sus": "frei_steuer_1",
+    "cooked": "frei_steuer_2",
+    "brainrot": "frei_steuer_3",
+    "endstadium": "frei_steuer_4"
+   }
+  },
+  {
+   "key": "existenz",
+   "label": "Ist Mimi echt / Philosophie",
+   "aura": 0,
+   "stichworte": [
+    "echt",
+    "gefühle",
+    "bewusstsein",
+    "sinn",
+    "leben",
+    "tot",
+    "seele"
+   ],
+   "wann": "Der Spieler fragt philosophisch, ob Mimi Gefühle hat, lebt oder eine Seele hat.",
+   "lines": {
+    "cozy_sus": "frei_existenz_1",
+    "cooked": "frei_existenz_2",
+    "brainrot": "frei_existenz_3",
+    "endstadium": "frei_existenz_4"
+   }
+  },
+  {
+   "key": "keller",
+   "label": "Keller / frühere Schatzis",
+   "aura": -66,
+   "stichworte": [
+    "keller",
+    "puppen",
+    "schaufensterpuppe",
+    "ex schatzi",
+    "früher",
+    "schrank",
+    "t-pose"
+   ],
+   "wann": "Der Spieler fragt nach dem Keller, den Schaufensterpuppen, früheren Schatzis oder den Mimi-Versionen im Schrank.",
+   "lines": {
+    "cozy_sus": "frei_keller_1",
+    "cooked": "frei_keller_2",
+    "brainrot": "frei_keller_3",
+    "endstadium": "frei_keller_4"
+   }
+  },
+  {
+   "key": "kompliment_anderer",
+   "label": "Lob für den Anderen",
+   "aura": -50,
+   "stichworte": [
+    "er ist cool",
+    "sie ist toll",
+    "mein bro",
+    "best friend",
+    "mitspieler ist"
+   ],
+   "wann": "Der Spieler lobt den jeweils anderen Mitspieler gegenüber Mimi.",
+   "lines": {
+    "cozy_sus": "frei_lobanderer_1",
+    "cooked": "frei_lobanderer_2",
+    "brainrot": "frei_lobanderer_3",
+    "endstadium": "frei_lobanderer_4"
+   }
+  },
+  {
+   "key": "heiratsantrag",
+   "label": "Heiratsantrag",
+   "aura": 1000,
+   "stichworte": [
+    "heirate",
+    "heiraten",
+    "verlobt",
+    "ring",
+    "hochzeit",
+    "marry"
+   ],
+   "wann": "Der Spieler macht Mimi einen Heiratsantrag oder spricht übers Heiraten.",
+   "lines": {
+    "cozy_sus": "frei_heirat_1",
+    "cooked": "frei_heirat_2",
+    "brainrot": "frei_heirat_3",
+    "endstadium": "frei_heirat_4"
+   }
+  },
+  {
+   "key": "schatzi_bitte",
+   "label": "Will Schatzi sein",
+   "aura": -30,
+   "stichworte": [
+    "ich will schatzi",
+    "mach mich",
+    "wähl mich",
+    "ich bin besser",
+    "slot"
+   ],
+   "wann": "Der Spieler bittet darum, Schatzi zu werden, oder argumentiert, dass er der bessere Schatzi ist.",
+   "lines": {
+    "cozy_sus": "frei_schatziwunsch_1",
+    "cooked": "frei_schatziwunsch_2",
+    "brainrot": "frei_schatziwunsch_3",
+    "endstadium": "frei_schatziwunsch_4"
+   }
+  }
+ ],
+ "extra": {
+  "anderer_zusatz": "frei_anderer_zusatz",
+  "wiederholung": "frei_wiederholung"
+ }
+}

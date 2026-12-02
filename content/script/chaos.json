@@ -1,0 +1,1054 @@
+{
+ "_doc": "Generiert aus chaos.md (build_data.js).",
+ "events": [
+  {
+   "id": "schwerkraft_aus",
+   "name": "Schwerkraft aus",
+   "minBrainrot": 15,
+   "duration": 8,
+   "weight": 4,
+   "desc": "Beide schweben langsam hoch, Möbel auch. Mimi schwebt kopfüber vorbei. Danach fällt alles mit Krach runter.",
+   "lines": [
+    "chaos_schwerkraft_1"
+   ]
+  },
+  {
+   "id": "koepfe_wachsen",
+   "name": "Köpfe wachsen",
+   "minBrainrot": 20,
+   "duration": 12,
+   "weight": 4,
+   "desc": "Die Köpfe beider Spieler wachsen auf 3× Größe (setHead 3). Türrahmen werden zum Problem.",
+   "lines": [
+    "chaos_koepfe_1"
+   ]
+  },
+  {
+   "id": "fake_update",
+   "name": "Fake-Update",
+   "minBrainrot": 15,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Vollbild-Overlay „Cozy Together wird aktualisiert … 1 %\". Bleibt 9 s bei 1 %, springt auf 100 %, Text „Neu: nichts. Behoben: nichts.\" Spieler können sich darunter weiterbewegen.",
+   "lines": [
+    "chaos_update_1"
+   ]
+  },
+  {
+   "id": "kevin_beigetreten",
+   "name": "Kevin ist beigetreten",
+   "minBrainrot": 15,
+   "duration": 6,
+   "weight": 5,
+   "desc": "Toast „Kevin ist dem Spiel beigetreten.\" Ein Kevin spawnt in der Tür, winkt. 2 s später: Toast „Kevin hat das Spiel verlassen (tot).\" Kevin fällt um, verschwindet. [KEVIN+1]",
+   "lines": [
+    "chaos_kevin_1",
+    "chaos_kevin_2"
+   ]
+  },
+  {
+   "id": "achievement_geatmet",
+   "name": "Achievement: Geatmet",
+   "minBrainrot": 10,
+   "duration": 4,
+   "weight": 5,
+   "desc": "Achievement-Popup mit Fanfare: „🏆 GEATMET – Du hast geatmet. −2000 Aura.\"",
+   "lines": [
+    "chaos_geatmet_1"
+   ]
+  },
+  {
+   "id": "steuerung_invertiert",
+   "name": "Steuerung invertiert",
+   "minBrainrot": 25,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Ein Spieler: Maus und WASD 10 s invertiert. Danach Popup „Entschuldigung. Das war Gerhard.\" [Okay] [Nicht okay].",
+   "lines": [
+    "chaos_invert_1"
+   ]
+  },
+  {
+   "id": "gans",
+   "name": "Gans läuft durchs Bild",
+   "minBrainrot": 15,
+   "duration": 6,
+   "weight": 5,
+   "desc": "Eine Gans watschelt quer durchs Bild, hupt einmal sehr laut, schaut in die Kamera, geht ab.",
+   "lines": [
+    "chaos_gans_1"
+   ]
+  },
+  {
+   "id": "untertitel_italienisch",
+   "name": "Untertitel auf Italienisch",
+   "minBrainrot": 30,
+   "duration": 20,
+   "weight": 3,
+   "desc": "Alle Untertitel 20 s lang in Fake-Italienisch (jedes Wort mit -ini/-ello/-issimo angehängt). Mimi spricht normal weiter.",
+   "lines": [
+    "chaos_italienisch_1"
+   ]
+  },
+  {
+   "id": "bluescreen",
+   "name": "Fake-Bluescreen",
+   "minBrainrot": 40,
+   "duration": 5,
+   "weight": 2,
+   "desc": "Pastellrosa Bluescreen: „:( Ein Problem ist aufgetreten: SCHATZI_NOT_FOUND\". Zähler 0→100 %, dann weiter.",
+   "lines": [
+    "chaos_bluescreen_1"
+   ]
+  },
+  {
+   "id": "clownskopf_abstimmung",
+   "name": "Chat stimmt ab: Clownskopf",
+   "minBrainrot": 25,
+   "duration": 20,
+   "weight": 4,
+   "desc": "Chat-Abstimmung „Wer kriegt einen Clownskopf?\" (Optionen: Spielernamen). Der Fake-Chat stimmt ab (rng, 60:40 gegen den aktuellen Schatzi). Gewinner bekommt 60 s Clownskopf + Tröte bei jedem Schritt.",
+   "lines": [
+    "chaos_clown_1"
+   ]
+  },
+  {
+   "id": "mimi_ruft_an",
+   "name": "Mimi ruft an",
+   "minBrainrot": 20,
+   "duration": 12,
+   "weight": 4,
+   "desc": "Ein Spieler bekommt einen Videoanruf (rundes Fenster), auch wenn Mimi im selben Raum steht. Der andere sieht Mimi, wie sie ein Handy ans Ohr hält und ihn dabei anstarrt.",
+   "lines": [
+    "chaos_anruf_1",
+    "chaos_anruf_2"
+   ]
+  },
+  {
+   "id": "werbung_taubenfutter",
+   "name": "Unüberspringbare Werbung",
+   "minBrainrot": 20,
+   "duration": 15,
+   "weight": 4,
+   "desc": "Vollbild-Werbung aus dem Pool WERBUNG (unten), Zufall. „Überspringen in 5…\" zählt runter, bei 0 steht „Überspringen in 5…\". Nach 15 s weg.",
+   "lines": [
+    "chaos_werbung_1"
+   ]
+  },
+  {
+   "id": "sigma_edit",
+   "name": "Sigma-Edit (zufällig)",
+   "minBrainrot": 25,
+   "duration": 4,
+   "weight": 3,
+   "desc": "Löst einen Sigma-Edit aus der Liste SIGMA (unten) beim nächsten passenden Ereignis aus, sonst bei der aktuellen Aktion des zufälligen Spielers.",
+   "lines": [
+    "chaos_sigma_1"
+   ]
+  },
+  {
+   "id": "reddit_koeder",
+   "name": "Aufmerksamkeits-Köder",
+   "minBrainrot": 35,
+   "duration": 40,
+   "weight": 2,
+   "desc": "Splitscreen: unten Endlos-Runner + Reddit-Story aus dem Pool REDDIT (Zufall). Banner „damit ihr nicht einschlaft 💤\". Spieler können normal weiterspielen.",
+   "lines": [
+    "chaos_reddit_1"
+   ]
+  },
+  {
+   "id": "deep_fried",
+   "name": "Deep-Fried",
+   "minBrainrot": 40,
+   "duration": 8,
+   "weight": 4,
+   "desc": "Bildfilter maximal frittiert (Sättigung, JPEG, Lens-Flares auf Augen). Bass-Boost auf alle Sounds.",
+   "lines": [
+    "chaos_deepfried_1"
+   ]
+  },
+  {
+   "id": "vine_boom_alles",
+   "name": "Alles macht Boom",
+   "minBrainrot": 35,
+   "duration": 15,
+   "weight": 3,
+   "desc": "15 s lang erzeugt JEDE Interaktion (E) einen Bass-Boom mit Kamera-Zoom.",
+   "lines": [
+    "chaos_boom_1"
+   ]
+  },
+  {
+   "id": "mimi_tpose",
+   "name": "Mimi T-Pose",
+   "minBrainrot": 30,
+   "duration": 6,
+   "weight": 3,
+   "desc": "Mimi geht mitten im Satz in T-Pose und gleitet 6 s langsam durch den Raum, Musik läuft weiter.",
+   "lines": [
+    "chaos_tpose_1"
+   ]
+  },
+  {
+   "id": "flauschi_ausbruch",
+   "name": "Herr Flauschi ist ausgebrochen",
+   "minBrainrot": 25,
+   "duration": 15,
+   "weight": 3,
+   "desc": "Herr Flauschi rast in einer Hamsterkugel durch die Wohnung und rammt Spieler (Schubs). Beschimpft jeden, den er trifft.",
+   "lines": [
+    "chaos_flauschi_1"
+   ]
+  },
+  {
+   "id": "gerhard_kontrolle",
+   "name": "Gerhard-Kontrolle",
+   "minBrainrot": 30,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Gerhard fliegt herein, landet auf dem Kopf eines Spielers, schaut sich um, fliegt weg. Toast „Kontrolle: bestanden (knapp)\".",
+   "lines": [
+    "chaos_gerhard_1"
+   ]
+  },
+  {
+   "id": "fps_10",
+   "name": "10 FPS",
+   "minBrainrot": 45,
+   "duration": 8,
+   "weight": 2,
+   "desc": "Spiel läuft 8 s mit 10 FPS (künstlich), oben rechts groß „FPS: 10 (Budget)\".",
+   "lines": [
+    "chaos_fps_1"
+   ]
+  },
+  {
+   "id": "namen_vertauscht",
+   "name": "Namen vertauscht",
+   "minBrainrot": 25,
+   "duration": 30,
+   "weight": 3,
+   "desc": "Die Namensschilder beider Spieler und der Schatzi-Status-Text im HUD sind 30 s vertauscht. Mimi spricht entsprechend falsch.",
+   "lines": [
+    "chaos_namen_1"
+   ]
+  },
+  {
+   "id": "schatzi_zufall",
+   "name": "Zufälliger Schatzi-Wechsel",
+   "minBrainrot": 20,
+   "duration": 3,
+   "weight": 3,
+   "desc": "Schatzi-Status wechselt ohne Grund. Konfetti für den Neuen, ein einzelnes graues Konfetti für den Alten.",
+   "lines": [
+    "chaos_schatziwechsel_1",
+    "chaos_schatziwechsel_2"
+   ]
+  },
+  {
+   "id": "lag_spike",
+   "name": "Lag-Spike",
+   "minBrainrot": 35,
+   "duration": 4,
+   "weight": 3,
+   "desc": "Beide Spieler werden 1,5 s zurückgesetzt (rubberband) und gleiten dann zurück. Fake-Ping „9999 ms\".",
+   "lines": [
+    "chaos_lag_1"
+   ]
+  },
+  {
+   "id": "kevin_regen",
+   "name": "Es regnet Kevins",
+   "minBrainrot": 60,
+   "duration": 8,
+   "weight": 2,
+   "desc": "Draußen vor allen Fenstern fallen Kevins an der Scheibe vorbei, mit Schirm, winkend. [KEVIN+3]",
+   "lines": [
+    "chaos_kevinregen_1"
+   ]
+  },
+  {
+   "id": "sound_vertauscht",
+   "name": "Sounds vertauscht",
+   "minBrainrot": 40,
+   "duration": 20,
+   "weight": 3,
+   "desc": "Alle Schrittgeräusche werden Furzgeräusche (synthetisiert), alle Türen machen „Gurr\".",
+   "lines": [
+    "chaos_sound_1"
+   ]
+  },
+  {
+   "id": "musik_phonk",
+   "name": "Phonk-Überfall",
+   "minBrainrot": 45,
+   "duration": 10,
+   "weight": 4,
+   "desc": "Musik wechselt hart auf Phonk, Kamera wackelt im Beat, Spieler laufen 20 % schneller.",
+   "lines": [
+    "chaos_phonk_1"
+   ]
+  },
+  {
+   "id": "alle_mimi",
+   "name": "Alle sind Mimi",
+   "minBrainrot": 65,
+   "duration": 10,
+   "weight": 2,
+   "desc": "Beide Spieler-Avatare werden 10 s zu Mimi-Kopien. Die echte Mimi schaut von einer zur anderen.",
+   "lines": [
+    "chaos_allemimi_1"
+   ]
+  },
+  {
+   "id": "mini",
+   "name": "Geschrumpft",
+   "minBrainrot": 30,
+   "duration": 12,
+   "weight": 3,
+   "desc": "Ein Spieler wird auf 20 % geschrumpft, Stimme im Sprachchat (falls vorhanden) piepsig. Herr Flauschi kommt aus der Lade und starrt ihn auf Augenhöhe an.",
+   "lines": [
+    "chaos_mini_1"
+   ]
+  },
+  {
+   "id": "boden_lava",
+   "name": "Der Boden ist Lava",
+   "minBrainrot": 50,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Text „DER BODEN IST LAVA\" (orange Arial). Wer 10 s lang den Boden berührt: „Du stellst dir vor, zu verbrennen.\" −100 Aura. Möbel sind sicher.",
+   "lines": [
+    "chaos_lava_1"
+   ]
+  },
+  {
+   "id": "mimi_glitch",
+   "name": "Mimi glitcht",
+   "minBrainrot": 40,
+   "duration": 5,
+   "weight": 3,
+   "desc": "Mimi flackert zwischen 5 Positionen im Raum, Stimme stottert.",
+   "lines": [
+    "chaos_glitch_1"
+   ]
+  },
+  {
+   "id": "chat_flut",
+   "name": "Chat-Flut",
+   "minBrainrot": 35,
+   "duration": 6,
+   "weight": 4,
+   "desc": "Chat spammt 6 s lang dieselbe Nachricht (Pool `chat_flut`), das Chat-Fenster wird kurz bildschirmfüllend.",
+   "lines": [
+    "chaos_chatflut_1"
+   ]
+  },
+  {
+   "id": "emoji_regen",
+   "name": "Emoji-Regen",
+   "minBrainrot": 20,
+   "duration": 6,
+   "weight": 5,
+   "desc": "💀😭🔥🥀🗿 regnen von oben, prallen am Boden ab, bleiben 6 s liegen.",
+   "lines": [
+    "chaos_emoji_1"
+   ]
+  },
+  {
+   "id": "jumpscare_fake",
+   "name": "Fake-Jumpscare",
+   "minBrainrot": 45,
+   "duration": 2,
+   "weight": 2,
+   "desc": "Bildschirm schwarz, lauter Ton, Gesicht erscheint – es ist der Pfannkuchen. Er sagt „Buh.\" und verschwindet.",
+   "lines": [
+    "chaos_buh_1"
+   ]
+  },
+  {
+   "id": "fov_extrem",
+   "name": "Sichtfeld 170°",
+   "minBrainrot": 50,
+   "duration": 10,
+   "weight": 2,
+   "desc": "FOV springt auf 170 (Fischauge), alles verzerrt. Mimis Gesicht ist extrem breit.",
+   "lines": [
+    "chaos_fov_1"
+   ]
+  },
+  {
+   "id": "vertikal",
+   "name": "Hochformat-Modus",
+   "minBrainrot": 40,
+   "duration": 15,
+   "weight": 3,
+   "desc": "Das Bild wird zu einem 9:16-Hochformat-Streifen in der Mitte, links und rechts geblurrte Kopie. Unten Text „Teil 2 in den Kommentaren\".",
+   "lines": [
+    "chaos_vertikal_1"
+   ]
+  },
+  {
+   "id": "npc_modus",
+   "name": "NPC-Modus",
+   "minBrainrot": 35,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Ein Spieler wird zum NPC: Er läuft 10 s automatisch hin und her und sagt per Untertitel nur „Guten Tag.\" / „Schönes Wetter.\" / „Ich hab nur einen Satz.\"",
+   "lines": [
+    "chaos_npc_1"
+   ]
+  },
+  {
+   "id": "mimi_singt",
+   "name": "Mimi singt",
+   "minBrainrot": 25,
+   "duration": 12,
+   "weight": 2,
+   "desc": "Mimi bleibt stehen und singt völlig falsch ein selbst ausgedachtes Lied (Lofi-Melodie).",
+   "lines": [
+    "chaos_singt_1"
+   ]
+  },
+  {
+   "id": "rueckwaerts",
+   "name": "Rückwärts",
+   "minBrainrot": 55,
+   "duration": 8,
+   "weight": 2,
+   "desc": "Alle Bewegungen der letzten 8 s werden rückwärts abgespielt (Replay), dann geht es normal weiter.",
+   "lines": [
+    "chaos_rueck_1"
+   ]
+  },
+  {
+   "id": "wackeldackel",
+   "name": "Wackelkopf",
+   "minBrainrot": 30,
+   "duration": 15,
+   "weight": 3,
+   "desc": "Alle Köpfe (Spieler, Mimi, Gerhard) wackeln auf Federn.",
+   "lines": [
+    "chaos_wackel_1"
+   ]
+  },
+  {
+   "id": "confetti_kanone",
+   "name": "Konfetti-Kanone",
+   "minBrainrot": 15,
+   "duration": 3,
+   "weight": 4,
+   "desc": "Konfetti explodiert aus einem zufälligen Möbelstück. Der Dreck aus Kap. 2 kreischt.",
+   "lines": [
+    "chaos_konfetti_1"
+   ]
+  },
+  {
+   "id": "popup_einzel",
+   "name": "Einzelnes Popup",
+   "minBrainrot": 20,
+   "duration": 8,
+   "weight": 5,
+   "desc": "Ein Popup aus der Popup-Hölle-Liste erscheint (nur bei einem Spieler). Nur der andere kann es schließen (wie im Minigame).",
+   "lines": [
+    "chaos_popup_1"
+   ]
+  },
+  {
+   "id": "erzaehler_kommentar",
+   "name": "Erzähler kommentiert",
+   "minBrainrot": 15,
+   "duration": 5,
+   "weight": 3,
+   "desc": "Nur Kap. 1–4: Der Erzähler beschreibt etwas, das der zufällige Spieler gerade tut, viel zu feierlich.",
+   "lines": [
+    "chaos_erzaehler_1",
+    "chaos_erzaehler_2"
+   ]
+  },
+  {
+   "id": "pfannkuchen_flucht",
+   "name": "Pfannkuchen auf der Flucht",
+   "minBrainrot": 20,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Ein Pfannkuchen rollt wie ein Rad aus der Küche durch die Wohnung und aus dem Fenster.",
+   "lines": [
+    "chaos_pfannkuchen_1"
+   ]
+  },
+  {
+   "id": "zeitlupe",
+   "name": "Zeitlupe",
+   "minBrainrot": 35,
+   "duration": 6,
+   "weight": 3,
+   "desc": "Alles in Zeitlupe, tiefe Stimmen, dramatische Chormusik. Wer springt, schwebt.",
+   "lines": [
+    "chaos_zeitlupe_1"
+   ]
+  },
+  {
+   "id": "cursor_zwei",
+   "name": "Zweiter Mauszeiger",
+   "minBrainrot": 45,
+   "duration": 10,
+   "weight": 2,
+   "desc": "Ein fremder Windows-Mauszeiger erscheint und klickt auf Dinge im Bild (Mimi, Lampe, den Anderen – der wird blau markiert und kurz 1 m verschoben).",
+   "lines": [
+    "chaos_cursor_1"
+   ]
+  },
+  {
+   "id": "mimi_bewertung",
+   "name": "Bewertungs-Popup",
+   "minBrainrot": 20,
+   "duration": 10,
+   "weight": 4,
+   "desc": "Das ☆☆☆☆☆-Popup aus Kap. 1 erscheint für beide. Wer nicht 5 gibt: −200 Aura und Mimi schaut ihn an.",
+   "lines": [
+    "chaos_bewertung_1",
+    "chaos_bewertung_2"
+   ]
+  },
+  {
+   "id": "lautstaerke",
+   "name": "Lautstärke 200 %",
+   "minBrainrot": 50,
+   "duration": 3,
+   "weight": 2,
+   "desc": "Alle Sounds 3 s auf Maximum, übersteuert, Bildschirm wackelt. Danach Popup: „Gehörschaden? Das war Gerhard.\"",
+   "lines": [
+    "chaos_laut_1"
+   ]
+  },
+  {
+   "id": "stille",
+   "name": "Totale Stille",
+   "minBrainrot": 30,
+   "duration": 6,
+   "weight": 2,
+   "desc": "6 s absolut kein Ton. Keine Musik, keine Schritte. Niemand reagiert. Danach normal.",
+   "lines": [
+    "chaos_stille_1"
+   ]
+  },
+  {
+   "id": "aura_regen",
+   "name": "Aura-Inflation",
+   "minBrainrot": 40,
+   "duration": 8,
+   "weight": 3,
+   "desc": "Alles gibt 8 s lang +1000 Aura. Danach Toast: „Aura-Inflation: alle Aura halbiert.\" (Werte halbieren sich tatsächlich.)",
+   "lines": [
+    "chaos_aurainflation_1"
+   ]
+  },
+  {
+   "id": "taube_schwarm",
+   "name": "Taubenschwarm",
+   "minBrainrot": 55,
+   "duration": 8,
+   "weight": 2,
+   "desc": "50 Tauben fliegen durch die Wohnung, durch die eine Wand rein, durch die andere raus. Alle tragen Krawatten.",
+   "lines": [
+    "chaos_tauben_1"
+   ]
+  },
+  {
+   "id": "schuhe_quietschen",
+   "name": "Alle Schuhe quietschen",
+   "minBrainrot": 25,
+   "duration": 20,
+   "weight": 3,
+   "desc": "Jetzt quietschen auch die Schuhe des Schatzi (wie beim Anderen). Mimi irritiert.",
+   "lines": [
+    "chaos_quietsch_1"
+   ]
+  },
+  {
+   "id": "loading_screen",
+   "name": "Ladebildschirm mitten im Raum",
+   "minBrainrot": 30,
+   "duration": 6,
+   "weight": 3,
+   "desc": "Ladebildschirm „Lädt…\" mit Tipp-Text, obwohl nichts lädt. Tipps (rng): „Tipp: Kevin stirbt.\" · „Tipp: Die Milch ist leer.\" · „Tipp: Der Hamster hat recht.\" · „Tipp: Es gibt keinen Notausgang.\" · „Tipp: Sie sehen gut aus. (Gilt nur für Schatzi.)\"",
+   "lines": [
+    "chaos_loading_1"
+   ]
+  },
+  {
+   "id": "mimi_selfie",
+   "name": "Mimi macht ein Selfie",
+   "minBrainrot": 20,
+   "duration": 6,
+   "weight": 3,
+   "desc": "Mimi rennt zu einem Spieler, Blitz, Foto erscheint 3 s als Polaroid-Overlay: Mimi strahlt, der Spieler mit geschlossenen Augen. Der Andere ist rausgeschnitten.",
+   "lines": [
+    "chaos_selfie_1"
+   ]
+  },
+  {
+   "id": "hamsterrad",
+   "name": "Wohnung ist ein Hamsterrad",
+   "minBrainrot": 70,
+   "duration": 10,
+   "weight": 2,
+   "desc": "Die ganze Wohnung dreht sich 10 s langsam um die Längsachse. Spieler laufen auf der Stelle. Herr Flauschi sitzt in der Mitte und lacht tief.",
+   "lines": [
+    "chaos_hamsterrad_1"
+   ]
+  },
+  {
+   "id": "dlc_kauf",
+   "name": "DLC-Angebot",
+   "minBrainrot": 50,
+   "duration": 10,
+   "weight": 3,
+   "desc": "Popup: „DLC: Gehen (nur 299 Aura)\". Wer nicht kauft, kann 10 s nur kriechen. Wer kauft, kann 10 s normal gehen. Danach ist es egal.",
+   "lines": [
+    "chaos_dlc_1"
+   ]
+  },
+  {
+   "id": "zwilling",
+   "name": "Mimi doppelt",
+   "minBrainrot": 60,
+   "duration": 10,
+   "weight": 2,
+   "desc": "Zwei Mimis im Raum, gleiche Bewegungen, sprechen synchron. Eine davon hat sechs Finger.",
+   "lines": [
+    "chaos_zwilling_1"
+   ]
+  },
+  {
+   "id": "brainrot_ansage",
+   "name": "Viech-Schrei",
+   "minBrainrot": 45,
+   "duration": 4,
+   "weight": 4,
+   "desc": "Bild friert ein, ein zufälliges Brainrot-Viech (viecher.json) füllt den Schirm, Ansager schreit seinen Namen.",
+   "lines": [
+    "chaos_viech_1"
+   ]
+  },
+  {
+   "id": "mimi_weint",
+   "name": "Mimi weint plötzlich",
+   "minBrainrot": 40,
+   "duration": 6,
+   "weight": 2,
+   "desc": "Mimi bricht ohne Grund in Tränen aus (Anime-Tränenfontänen), dann ist sie sofort wieder normal.",
+   "lines": [
+    "chaos_weint_1"
+   ]
+  },
+  {
+   "id": "rechnung",
+   "name": "Rechnung von Gerhard",
+   "minBrainrot": 35,
+   "duration": 6,
+   "weight": 3,
+   "desc": "Unter der Tür wird ein Brief durchgeschoben. Wer ihn aufhebt: „Rechnung: Atmen (Dezember): 2000 Aura.\" Wird sofort abgezogen.",
+   "lines": [
+    "chaos_rechnung_1"
+   ]
+  },
+  {
+   "id": "letzte_chance",
+   "name": "Fake-Spielende",
+   "minBrainrot": 75,
+   "duration": 6,
+   "weight": 1,
+   "desc": "Credits laufen plötzlich los, „DANKE FÜRS SPIELEN\". Nach 4 s reißt Mimi den Abspann wie einen Vorhang weg.",
+   "lines": [
+    "chaos_ende_1"
+   ]
+  },
+  {
+   "id": "six_seven",
+   "name": "Six Seven",
+   "minBrainrot": 30,
+   "duration": 4,
+   "weight": 4,
+   "desc": "Riesige Zahlen „6\" und „7\" fallen links und rechts ins Bild, wippen auf und ab wie eine Waage.",
+   "lines": [
+    "chaos_67_1"
+   ]
+  },
+  {
+   "id": "ragebait",
+   "name": "Ragebait-Thumbnail",
+   "minBrainrot": 40,
+   "duration": 5,
+   "weight": 3,
+   "desc": "Bildschirm friert ein und wird zu einem YouTube-artigen Thumbnail: roter Pfeil auf einen Spieler, Text „ER HAT DAS WIRKLICH GEMACHT?! (NICHT CLICKBAIT)\", Schockgesicht von Mimi.",
+   "lines": [
+    "chaos_ragebait_1"
+   ]
+  },
+  {
+   "id": "glitzer",
+   "name": "Glitzer-Infektion",
+   "minBrainrot": 20,
+   "duration": 30,
+   "weight": 3,
+   "desc": "Ein Spieler hinterlässt 30 s eine Glitzerspur. Die Glitzer aus Kap. 2 rufen nach ihm.",
+   "lines": [
+    "chaos_glitzer_1"
+   ]
+  },
+  {
+   "id": "kuehlschrank_offen",
+   "name": "Kühlschrank öffnet sich",
+   "minBrainrot": 45,
+   "duration": 8,
+   "weight": 2,
+   "desc": "Der Kühlschrank geht von selbst auf. Brigitte schaut heraus, lächelt, schließt ihn wieder.",
+   "lines": [
+    "chaos_kuehlschrank_1"
+   ]
+  },
+  {
+   "id": "narrator_fehler",
+   "name": "Falscher Erzähler",
+   "minBrainrot": 55,
+   "duration": 5,
+   "weight": 2,
+   "desc": "Die Erzähler-Stimme liest kurz einen Satz aus einem ganz anderen Spiel vor.",
+   "lines": [
+    "chaos_narrator_1"
+   ]
+  },
+  {
+   "id": "kevin_mama_anruf",
+   "name": "Kevins Mama ruft an",
+   "minBrainrot": 45,
+   "duration": 8,
+   "weight": 2,
+   "desc": "Festnetztelefon klingelt. Wer abhebt (E, 5 s Zeit), hört Kevins Mama. Sonst: Anrufbeantworter.",
+   "lines": [
+    "chaos_mama_1"
+   ]
+  }
+ ],
+ "sigma": [
+  {
+   "id": "sigma_kuehlschrank",
+   "title": "Kühlschrank geöffnet",
+   "desc": "Text: „ER HAT DEN KÜHLSCHRANK GEÖFFNET.\"",
+   "lines": [
+    "sigma_kuehlschrank_1"
+   ]
+  },
+  {
+   "id": "sigma_sitzen",
+   "title": "Hingesetzt",
+   "desc": "Text: „ER HAT SICH HINGESETZT.\" (Sofa/Stuhl)",
+   "lines": [
+    "sigma_sitzen_1"
+   ]
+  },
+  {
+   "id": "sigma_licht",
+   "title": "Licht an",
+   "desc": "Text: „ER HAT DAS LICHT ANGEMACHT.\"",
+   "lines": [
+    "sigma_licht_1"
+   ]
+  },
+  {
+   "id": "sigma_salz",
+   "title": "Salz gereicht",
+   "desc": "Text: „ER HAT DAS SALZ GEREICHT.\" (Kap. 3, fest)",
+   "lines": [
+    "sigma_salz_1"
+   ]
+  },
+  {
+   "id": "sigma_tuer",
+   "title": "Tür zugemacht",
+   "desc": "Text: „ER HAT DIE TÜR GESCHLOSSEN. LEISE.\"",
+   "lines": [
+    "sigma_tuer_1"
+   ]
+  },
+  {
+   "id": "sigma_bett",
+   "title": "Bett gemacht",
+   "desc": "Text: „ER HAT SEIN BETT GEMACHT.\" (beim Anderen: „ER HAT EIN BETT GEMACHT, DAS NICHT SEINS IST.\")",
+   "lines": [
+    "sigma_bett_1"
+   ]
+  },
+  {
+   "id": "sigma_wasser",
+   "title": "Wasser getrunken",
+   "desc": "Text: „HYDRATION. KEIN KOMMENTAR.\"",
+   "lines": [
+    "sigma_wasser_1"
+   ]
+  },
+  {
+   "id": "sigma_zahnbuerste",
+   "title": "Zähne geputzt",
+   "desc": "Text: „ZWEI MINUTEN. KEINE SEKUNDE WENIGER.\"",
+   "lines": [
+    "sigma_zahn_1"
+   ]
+  },
+  {
+   "id": "sigma_basilikum",
+   "title": "Basilikum gegossen",
+   "desc": "Text: „ER HAT DIE PFLANZE GEGOSSEN.\"",
+   "lines": [
+    "sigma_basilikum_1"
+   ]
+  },
+  {
+   "id": "sigma_semmel",
+   "title": "Semmel an Gerhard",
+   "desc": "Text: „ER HAT DEN VERMIETER GEFÜTTERT.\"",
+   "lines": [
+    "sigma_semmel_1"
+   ]
+  },
+  {
+   "id": "sigma_klo",
+   "title": "Klo NICHT gespült",
+   "desc": "Text: „ER HAT … NICHT GESPÜLT.\" (Spieler verlässt das Bad nach Klo-Benutzung ohne zu spülen – Klo-E einmal und weg)",
+   "lines": [
+    "sigma_klo_1"
+   ]
+  },
+  {
+   "id": "sigma_pfannkuchen",
+   "title": "Pfannkuchen verschont",
+   "desc": "Text: „ER HAT DEN PFANNKUCHEN NICHT GEGESSEN.\" (Wer den sprechenden Pfannkuchen in Kap. 1 zurücklegt)",
+   "lines": [
+    "sigma_pfannkuchen_1"
+   ]
+  },
+  {
+   "id": "sigma_schuhe",
+   "title": "Schuhe ausgezogen",
+   "desc": "Text: „ER HAT DIE SCHUHE AN DER TÜR AUSGEZOGEN.\" (beim Betreten der Wohnung; Mimi weint vor Rührung)",
+   "lines": [
+    "sigma_schuhe_1"
+   ]
+  },
+  {
+   "id": "sigma_stehen",
+   "title": "Einfach stehen geblieben",
+   "desc": "Text: „ER STAND EINFACH DA.\" (Spieler steht 20 s still, während Mimi redet)",
+   "lines": [
+    "sigma_stehen_1"
+   ]
+  }
+ ],
+ "reddit": [
+  {
+   "id": "red_story_01",
+   "title": "„Bin ich das Arschloch, weil ich meinen Mitbewohner mit einer Taube ersetzt habe?\"",
+   "desc": "",
+   "lines": [
+    "red_story_01_1",
+    "red_story_01_2",
+    "red_story_01_3",
+    "red_story_01_4"
+   ]
+  },
+  {
+   "id": "red_story_02",
+   "title": "„Meine Freundin ist eine App und will, dass ich sie bewerte\"",
+   "desc": "",
+   "lines": [
+    "red_story_02_1",
+    "red_story_02_2",
+    "red_story_02_3",
+    "red_story_02_4"
+   ]
+  },
+  {
+   "id": "red_story_03",
+   "title": "„Mein Hamster beschimpft mich jeden Morgen auf Wienerisch\"",
+   "desc": "",
+   "lines": [
+    "red_story_03_1",
+    "red_story_03_2",
+    "red_story_03_3",
+    "red_story_03_4"
+   ]
+  },
+  {
+   "id": "red_story_04",
+   "title": "„Mein Nachbar Kevin stirbt ständig\"",
+   "desc": "",
+   "lines": [
+    "red_story_04_1",
+    "red_story_04_2",
+    "red_story_04_3",
+    "red_story_04_4"
+   ]
+  },
+  {
+   "id": "red_story_05",
+   "title": "„Ich habe einmal die AGB gelesen\"",
+   "desc": "",
+   "lines": [
+    "red_story_05_1",
+    "red_story_05_2",
+    "red_story_05_3",
+    "red_story_05_4"
+   ]
+  },
+  {
+   "id": "red_story_06",
+   "title": "„Meine Mutter kommentiert jeden Stream, auch fremde\"",
+   "desc": "",
+   "lines": [
+    "red_story_06_1",
+    "red_story_06_2",
+    "red_story_06_3",
+    "red_story_06_4"
+   ]
+  },
+  {
+   "id": "red_story_07",
+   "title": "„Mein Supermarkt hat keinen Ausgang\"",
+   "desc": "",
+   "lines": [
+    "red_story_07_1",
+    "red_story_07_2",
+    "red_story_07_3",
+    "red_story_07_4"
+   ]
+  },
+  {
+   "id": "red_story_08",
+   "title": "„Mein Erzähler hat gekündigt\"",
+   "desc": "",
+   "lines": [
+    "red_story_08_1",
+    "red_story_08_2",
+    "red_story_08_3",
+    "red_story_08_4"
+   ]
+  },
+  {
+   "id": "red_story_09",
+   "title": "„Mein Toaster behauptet, das Internet zu sein\"",
+   "desc": "",
+   "lines": [
+    "red_story_09_1",
+    "red_story_09_2",
+    "red_story_09_3",
+    "red_story_09_4"
+   ]
+  }
+ ],
+ "ads": [
+  {
+   "id": "ad_taubenfutter",
+   "title": "Gerhards Taubenfutter „Paragrafen-Crunch\"",
+   "desc": "Bild: Gerhard in Bademantel isst aus einer Schüssel, Zeitlupe, Körner fliegen. Kleingedrucktes: „*Nicht für Menschen. Nicht für Kevins. Enthält Paragrafen.\"",
+   "lines": [
+    "ad_taubenfutter_1",
+    "ad_taubenfutter_2"
+   ]
+  },
+  {
+   "id": "ad_schatziplus",
+   "title": "Schatzi+ Premium",
+   "desc": "Bild: Mimi in einem Glitzer-Studio, Herzchen. Preisschild „nur 4,99 Gefühle/Monat\".",
+   "lines": [
+    "ad_schatziplus_1",
+    "ad_schatziplus_2"
+   ]
+  },
+  {
+   "id": "ad_aura_tropfen",
+   "title": "Aura-Tropfen",
+   "desc": "Bild: Fläschchen, Lens Flares, ein Mann mit Sonnenbrille.",
+   "lines": [
+    "ad_aura_1"
+   ]
+  },
+  {
+   "id": "ad_kevin_versicherung",
+   "title": "Kevin-Versicherung",
+   "desc": "Bild: Ein Kevin lächelt, Stockfoto. Plötzlich fällt ein Klavier auf ihn. Logo „KEVINSICHER\".",
+   "lines": [
+    "ad_kevin_1",
+    "ad_kevin_2"
+   ]
+  },
+  {
+   "id": "ad_brigitte",
+   "title": "BILLIG – Treuepunkte",
+   "desc": "Bild: Kassiererin Brigitte zu nah an der Kamera, Supermarkt im Hintergrund.",
+   "lines": [
+    "ad_brigitte_1"
+   ]
+  },
+  {
+   "id": "ad_mikrowelle",
+   "title": "Die Mikrowelle – Live-Tour",
+   "desc": "Bild: Die Mikrowelle auf einer Bühne, Pyrotechnik, Konfetti.",
+   "lines": [
+    "ad_mikro_1"
+   ]
+  },
+  {
+   "id": "ad_flauschi_kurs",
+   "title": "Herr Flauschis Benimmkurs",
+   "desc": "Bild: Herr Flauschi mit Brille vor einer Kreidetafel, auf der „Hände foitn, Goschn hoitn\" steht.",
+   "lines": [
+    "ad_flauschi_1"
+   ]
+  },
+  {
+   "id": "ad_steuerberater",
+   "title": "Steuerberater Horst",
+   "desc": "Bild: Ein Mann im grauen Anzug zwischen Aktenbergen. Text „Horst. Seit 1987 im Chat.\"",
+   "lines": [
+    "ad_horst_1"
+   ]
+  },
+  {
+   "id": "ad_milch",
+   "title": "Milch – jetzt auch voll",
+   "desc": "Bild: Milchpackung dreht sich in Zeitlupe, golden. Darunter „NEU: VOLL\".",
+   "lines": [
+    "ad_milch_1",
+    "ad_milch_2"
+   ]
+  },
+  {
+   "id": "ad_pfannkuchen",
+   "title": "Pfannkuchen-Schutzbund",
+   "desc": "Bild: Spendenaufruf-Ästhetik, trauriger Pfannkuchen in Schwarz-Weiß, Geigen.",
+   "lines": [
+    "ad_pfannkuchen_1",
+    "ad_pfannkuchen_2"
+   ]
+  },
+  {
+   "id": "ad_kevingpt",
+   "title": "KevinGPT Pro",
+   "desc": "Bild: Futuristisches Logo, Neonlinien, ein Röhrenmonitor.",
+   "lines": [
+    "ad_kevingpt_1"
+   ]
+  },
+  {
+   "id": "ad_treppenhaus",
+   "title": "Das Treppenhaus – Coming Soon",
+   "desc": "Bild: Bauzaun, Architekturmodell, Gerhard mit Bauhelm, Countdown „Fertigstellung: 2019\".",
+   "lines": [
+    "ad_treppenhaus_1"
+   ]
+  }
+ ]
+}

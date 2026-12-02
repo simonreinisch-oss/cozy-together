@@ -1,0 +1,122 @@
+{
+ "checkered_pavement_tiles": {
+  "authors": "Amal Kumar",
+  "dims_mm": [
+   2000,
+   2000
+  ],
+  "license": "CC0 1.0",
+  "name": "Checkered Pavement Tiles",
+  "url": "https://polyhaven.com/a/checkered_pavement_tiles"
+ },
+ "fabric_pattern_05": {
+  "authors": "Rob Tuytel",
+  "dims_mm": [
+   500,
+   499.9999403953552
+  ],
+  "license": "CC0 1.0",
+  "name": "Fabric Pattern 05",
+  "url": "https://polyhaven.com/a/fabric_pattern_05"
+ },
+ "fabric_pattern_07": {
+  "authors": "Rob Tuytel",
+  "dims_mm": [
+   400.0000059604645,
+   400.00003576278687
+  ],
+  "license": "CC0 1.0",
+  "name": "Fabric Pattern 07",
+  "url": "https://polyhaven.com/a/fabric_pattern_07"
+ },
+ "grey_plaster": {
+  "authors": "Rob Tuytel",
+  "dims_mm": [
+   1000,
+   1000
+  ],
+  "license": "CC0 1.0",
+  "name": "Grey Plaster",
+  "url": "https://polyhaven.com/a/grey_plaster"
+ },
+ "herringbone_parquet": {
+  "authors": "Jenelle van Heerden, Sergej Majboroda",
+  "dims_mm": [
+   3400.0000953674316,
+   3400.0000953674316
+  ],
+  "license": "CC0 1.0",
+  "name": "Herringbone Parquet",
+  "url": "https://polyhaven.com/a/herringbone_parquet"
+ },
+ "interior_tiles": {
+  "authors": "Charlotte Baglioni",
+  "dims_mm": [
+   1899.9998569488525,
+   1899.9998569488525
+  ],
+  "license": "CC0 1.0",
+  "name": "Interior Tiles",
+  "url": "https://polyhaven.com/a/interior_tiles"
+ },
+ "kitchen_wood": {
+  "authors": "Rob Tuytel",
+  "dims_mm": [
+   600.0000238418579,
+   600.0000238418579
+  ],
+  "license": "CC0 1.0",
+  "name": "Kitchen Wood",
+  "url": "https://polyhaven.com/a/kitchen_wood"
+ },
+ "long_white_tiles": {
+  "authors": "Jenelle van Heerden, Sergej Majboroda",
+  "dims_mm": [
+   1269.9999809265137,
+   1269.9999809265137
+  ],
+  "license": "CC0 1.0",
+  "name": "Long White Tiles",
+  "url": "https://polyhaven.com/a/long_white_tiles"
+ },
+ "marble_mosaic_tiles": {
+  "authors": "Amal Kumar",
+  "dims_mm": [
+   2000,
+   2000
+  ],
+  "license": "CC0 1.0",
+  "name": "Marble Mosaic Tiles",
+  "url": "https://polyhaven.com/a/marble_mosaic_tiles"
+ },
+ "painted_plaster_wall": {
+  "authors": "Amal Kumar",
+  "dims_mm": [
+   2000,
+   2000
+  ],
+  "license": "CC0 1.0",
+  "name": "Painted Plaster Wall",
+  "url": "https://polyhaven.com/a/painted_plaster_wall"
+ },
+ "poly_wool_herringbone": {
+  "authors": "colormass, Rico Cilliers",
+  "dims_mm": [
+   270.0788548673393,
+   275.70000290870667
+  ],
+  "license": "CC0 1.0",
+  "name": "Poly Wool Herringbone",
+  "url": "https://polyhaven.com/a/poly_wool_herringbone"
+ },
+ "white_oak_veneer": {
+  "authors": "Jenelle van Heerden",
+  "dims_mm": [
+   500,
+   500
+  ],
+  "license": "CC0 1.0",
+  "name": "White Oak Veneer",
+  "url": "https://polyhaven.com/a/white_oak_veneer"
+ }
+}

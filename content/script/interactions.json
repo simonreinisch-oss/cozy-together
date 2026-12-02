@@ -1,0 +1,4678 @@
+{
+ "_doc": "Generiert aus content/script/hub.md (build_data.js). Nicht von Hand ändern. Regeln siehe hub.md Kopf.",
+ "objects": [
+  {
+   "id": "bett",
+   "label": "Bett",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Bett gemacht",
+     "effect": "Decke glättet sich, kleines Glitzern.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_bett_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 2,
+     "reason": "hingelegt",
+     "effect": "Spieler legt sich hin (Kamera an die Decke), 3 s, dann wieder auf. Für den Anderen: Bett schiebt ihn sanft auf den Boden.",
+     "unlock": null,
+     "only": "anderer",
+     "loop": false,
+     "lines": [
+      "hub_bett_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "Bett zerwühlt",
+     "effect": "Spieler springt auf dem Bett, Federn fliegen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_bett_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "unter das Bett geschaut",
+     "effect": "Kamera schaut unters Bett: Staub, ein Socken, ein zweiter Kevin-Umriss, ganz klein.",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_bett_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": -66,
+     "reason": "zu lange unters Bett geschaut",
+     "effect": "Unter dem Bett liegt jetzt ein Zettel: „hallo\". Nimmt man ihn: weg.",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_bett_5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kissen",
+   "label": "Kopfkissen",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 3,
+     "reason": "aufgeschüttelt",
+     "effect": "Kissen plustert sich.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kissen_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "gekuschelt",
+     "effect": "Spieler umarmt das Kissen (Emote).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kissen_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "Kissenschlacht verloren",
+     "effect": "Spieler wirft automatisch das Kissen gegen die Wand, es prallt zurück ins Gesicht.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kissen_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Kissen umgedreht",
+     "effect": "Auf der Unterseite ist Mimis Gesicht aufgestickt. Es blinzelt.",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kissen_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wecker",
+   "label": "Wecker",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 1,
+     "reason": "Wecker gestellt",
+     "effect": "Zeigt 07:00.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wecker_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 1,
+     "reason": "Wecker verstellt",
+     "effect": "Zeigt 07:61.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wecker_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "Wecker geweckt",
+     "effect": "Wecker klingelt sofort laut (Bassboost), springt durchs Zimmer.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wecker_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Snooze",
+     "effect": "Wecker schläft ein (schnarcht).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wecker_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nachttischlampe",
+   "label": "Nachttischlampe",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Licht an",
+     "effect": "warmes Licht.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 2,
+     "reason": "Licht aus",
+     "effect": "dunkel.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 1000,
+     "reason": "Licht an (SIGMA)",
+     "effect": "**Sigma-Edit** (S/W, Zoom, Phonk, „ER HAT DAS LICHT ANGEMACHT.\") – nur beim ersten Mal, ab c3.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_lampe_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -5,
+     "reason": "Licht verwirrt",
+     "effect": "Lampe flackert im Takt von Phonk.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_lampe_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kleiderschrank",
+   "label": "Kleiderschrank",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Schrank geöffnet",
+     "effect": "Ordentliche Kleider, alle rosa.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schrank_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Schrank durchsucht",
+     "effect": "Zwischen den Kleidern: ein Rentier-Pulli (Kevin-Pulli).",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schrank_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 50,
+     "reason": "anprobiert",
+     "effect": "Spieler trägt jetzt den Rentier-Pulli (Avatar-Kostüm bis Kapitelende). Mimi starrt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schrank_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -100,
+     "reason": "Buddy gesagt (fast)",
+     "effect": "Ein Schuss-Geräusch irgendwo in der Ferne. Nichts passiert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schrank_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teppich_schlafzimmer",
+   "label": "Teppich (Naturwaldverdachtsfläche)",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 1,
+     "reason": "auf Teppich gestanden",
+     "effect": "Teppich ist flauschig.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_teppich_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -40,
+     "reason": "Naturwaldverdachtsfläche betreten",
+     "effect": "Kleines Schild sprießt aus dem Teppich „NATURWALDVERDACHTSFLÄCHE – Betreten verboten\".",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_teppich_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Teppich angehoben",
+     "effect": "Darunter: Holzboden. Normal. (Ab c7: Falltür, siehe c7.)",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_teppich_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mimi_poster",
+   "label": "Poster „Mimi – Album ‚Retention'\"",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Poster angeschaut",
+     "effect": "Mimi auf dem Poster zwinkert nicht. Noch nicht.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_poster_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Poster zwinkert",
+     "effect": "Mimi auf dem Poster zwinkert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_poster_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "Poster abgerissen",
+     "effect": "Poster fällt. Dahinter: noch ein Poster, gleiches Motiv. Dahinter: noch eins.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_poster_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tagebuch",
+   "label": "Mimis Tagebuch",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": -50,
+     "reason": "Tagebuch geöffnet",
+     "effect": "Text-Overlay (UI, handschriftlich): „Liebes Tagebuch, heute hat Schatzi ‚Guten Morgen' gesagt. Ich habe es 4.000 Mal angehört.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tagebuch_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -50,
+     "reason": "weitergelesen",
+     "effect": "UI: „Liebes Tagebuch, es sind ZWEI. Ich habe nur einen Slot. Ich habe das Handbuch gelesen. Es gibt kein Handbuch.\"",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tagebuch_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -100,
+     "reason": "Passwort gefunden",
+     "effect": "UI: „Passwort für alles: schatzi123. Passwort für den Keller: ———\" (geschwärzt).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tagebuch_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "neue Seite",
+     "effect": "UI: Die letzte Seite füllt sich live mit „er liest es er liest es er liest es\".",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "fenster_schlafzimmer",
+   "label": "Schlafzimmerfenster",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "gelüftet",
+     "effect": "Fenster auf, Vögel, frische Luft.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "rausgeschaut",
+     "effect": "Unten: eine Straße, Autos, alles normal. Ab c4: Die Straße ist ein Supermarktgang.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_fensterschlaf_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "Taube gesehen",
+     "effect": "Gerhard sitzt plötzlich auch hier am Fensterbrett.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_fensterschlaf_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hausschuhe",
+   "label": "Hasen-Hausschuhe",
+   "room": "Schlafzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 15,
+     "reason": "Hausschuhe angezogen",
+     "effect": "Schritte werden flauschig.",
+     "unlock": null,
+     "only": "schatzi",
+     "loop": false,
+     "lines": [
+      "hub_hausschuhe_1"
+     ],
+     "variants": [
+      {
+       "step": "1b",
+       "aura": -15,
+       "reason": "Hausschuhe verweigert",
+       "effect": "Hausschuhe hüpfen weg wie echte Hasen.",
+       "unlock": null,
+       "only": "anderer",
+       "loop": false,
+       "lines": [
+        "hub_hausschuhe_1b"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Hausschuhe gestreichelt",
+     "effect": "Hausschuh-Hasen schnurren.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "Hausschuhe geworfen",
+     "effect": "Die Hasen beißen zurück (Bildschirm wackelt).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "klo",
+   "label": "Klo",
+   "room": "Bad",
+   "unlock": null,
+   "persona": "Ein Klo, das sich für einen Philosophen hält. Spricht in tiefen Gedanken über das Loslassen. Antwortet immer mit einem Satz, der mit „Alles fließt\" endet.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "gespült",
+     "effect": "Spülgeräusch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "gespült (2)",
+     "effect": "Spülgeräusch, minimal lauter.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 5,
+     "reason": "gespült (3)",
+     "effect": "Spülgeräusch mit Hall.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klo_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 10,
+     "reason": "gespült (4)",
+     "effect": "Spülung mit Bassboost.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "5",
+     "aura": 10,
+     "reason": "gespült (5)",
+     "effect": "Wasser wirbelt, kleine Regenbögen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klo_5"
+     ]
+    },
+    {
+     "step": "6",
+     "aura": -20,
+     "reason": "gespült (6)",
+     "effect": "Spülung singt eine Note.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klo_6"
+     ]
+    },
+    {
+     "step": "7",
+     "aura": 20,
+     "reason": "gespült (7)",
+     "effect": "Spülung spielt die Lofi-Melodie aus Kap. 1.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "8",
+     "aura": -50,
+     "reason": "gespült (8)",
+     "effect": "Klodeckel klappert von selbst, eine Stimme aus dem Abfluss:",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klo_8"
+     ]
+    },
+    {
+     "step": "9",
+     "aura": 0,
+     "reason": "gespült (9)",
+     "effect": "Das Bad wird dunkel. Nur das Klo leuchtet blau.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klo_9"
+     ]
+    },
+    {
+     "step": "10",
+     "aura": 500,
+     "reason": "GEHEIMLEVEL",
+     "effect": "Spieler wird ins Klo gesogen → Minigame `klo_geheimlevel` (falls gebaut; sonst: 3 s Wirbel-Effekt, Spieler kommt nass aus der Dusche wieder raus). Achievement „Klo-Kapitän\".",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_klo_10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waschbecken",
+   "label": "Waschbecken",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 3,
+     "reason": "Hände gewaschen",
+     "effect": "Wasser, Seifenblasen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waschbecken_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 3,
+     "reason": "Gesicht gewaschen",
+     "effect": "Bildschirm kurz nass, Tropfen auf der „Linse\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -5,
+     "reason": "Wasser verschwendet",
+     "effect": "Wasser läuft und läuft, Becken läuft über.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waschbecken_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Seife gegessen",
+     "effect": "Spieler isst die Seife (Emote), Blasen kommen aus dem Mund beim Reden für 30 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waschbecken_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spiegel",
+   "label": "Badezimmerspiegel",
+   "room": "Bad",
+   "unlock": null,
+   "persona": "Das Spiegelbild des Spielers. Antwortet immer leicht anders, als der Spieler gefragt hat, und ist überzeugt, der echte zu sein. Höflich, unheimlich, kurz.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "in den Spiegel geschaut",
+     "effect": "Normales Spiegelbild.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Spiegelbild beobachtet",
+     "effect": "Spiegelbild blinzelt 0,3 s zu spät.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Spiegelbild winkt",
+     "effect": "Spiegelbild winkt. Der Spieler hat nicht gewunken.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_spiegel_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -50,
+     "reason": "Spiegelbild beleidigt",
+     "effect": "Spiegelbild verschränkt die Arme, dreht sich weg.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_spiegel_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "Spiegelbild fehlt",
+     "effect": "Spiegel ist leer. Nur der Raum. Nach 5 s ist das Spiegelbild wieder da, mit nassen Haaren.",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_spiegel_5"
+     ]
+    },
+    {
+     "step": "6",
+     "aura": 0,
+     "reason": "Spiegelbild = Mimi",
+     "effect": "Im Spiegel steht hinter dem Spieler Mimi. Dreht man sich um: niemand.",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_spiegel_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dusche",
+   "label": "Dusche",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 10,
+     "reason": "geduscht",
+     "effect": "Wasserdampf, Spieler-Kamera beschlägt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "gesungen",
+     "effect": "Spieler singt unter der Dusche (Emote, Lofi gesummt).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_dusche_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "kalt geduscht",
+     "effect": "Plötzlich eiskalt, Spieler zittert 5 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_dusche_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 200,
+     "reason": "Duschgedanke",
+     "effect": "Bild wird kurz S/W, Text: „Was, wenn Mimi das Spiel spielt und WIR die NPCs sind?\" (Sigma-Edit-Variante, ohne Phonk, mit Regen-Lofi).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "gummiente",
+   "label": "Gummiente",
+   "room": "Bad",
+   "unlock": null,
+   "persona": "Eine Gummiente, die sich für eine Kriegsveteranin hält. Spricht in kurzen, dramatischen Sätzen über „die Wanne\" und „damals im Schaum\".",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 1,
+     "reason": "gequietscht",
+     "effect": "Quietsch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 1,
+     "reason": "gequietscht (laut)",
+     "effect": "Quietsch mit Bassboost.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Ente spricht",
+     "effect": "Ente dreht sich zum Spieler.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ente_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -10,
+     "reason": "Ente beleidigt",
+     "effect": "Ente schwimmt in die Ecke der Wanne und starrt die Wand an.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ente_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zahnbuerste",
+   "label": "Zahnbürste",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 10,
+     "reason": "Zähne geputzt",
+     "effect": "Funkeln-Effekt.",
+     "unlock": null,
+     "only": "schatzi",
+     "loop": false,
+     "lines": [
+      "hub_zahnbuerste_1"
+     ],
+     "variants": [
+      {
+       "step": "1b",
+       "aura": -10,
+       "reason": "fremde Zahnbürste benutzt",
+       "effect": "Es gibt nur eine. Er benutzt Schatzis.",
+       "unlock": null,
+       "only": "anderer",
+       "loop": false,
+       "lines": [
+        "hub_zahnbuerste_1b"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Zahnbürsten zusammengebunden",
+     "effect": "Zwei Zahnbürsten, mit rosa Schleife zusammengebunden.",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_zahnbuerste_2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waage",
+   "label": "Personenwaage",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "gewogen",
+     "effect": "Display: „68 kg\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waage_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -100,
+     "reason": "gewogen und für zu leicht befunden",
+     "effect": "Display: „3 Aura\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waage_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "zu zweit gewogen",
+     "effect": "Wenn beide draufstehen: Display „ÜBERBELEGUNG\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waage_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Waage weint",
+     "effect": "Display: „bitte runter\".",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "klopapier",
+   "label": "Klopapier",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "abgerollt",
+     "effect": "Ein Blatt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 2,
+     "reason": "weiter abgerollt",
+     "effect": "Zehn Blätter.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "alles abgerollt",
+     "effect": "Die Rolle rollt endlos aus dem Bad, durch die Wohnung, aus der Tür.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klopapier_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Rolle gelesen",
+     "effect": "Auf dem Papier ist die Hausordnung gedruckt.",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klopapier_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medizinschrank",
+   "label": "Medizinschrank",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "geöffnet",
+     "effect": "Pflaster, Tabletten mit Etikett „GEGEN ZWEITEN SPIELER (nicht wirksam)\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_medizin_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Pflaster genommen",
+     "effect": "Spieler hat ein Pflaster auf der Stirn (Avatar-Deko, bleibt).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 20,
+     "reason": "Aura-Tropfen genommen",
+     "effect": "Flasche „AURA-TROPFEN (homöopathisch)\". Toast „+20 Aura (Placebo)\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_medizin_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "badewanne",
+   "label": "Badewanne",
+   "room": "Bad",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 10,
+     "reason": "gebadet",
+     "effect": "Spieler sitzt in der Wanne (Kamera tief), Schaum.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_badewanne_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Badeschaum",
+     "effect": "Schaum wächst über den Bildschirm.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 50,
+     "reason": "Strandfolge-Vibe",
+     "effect": "Sonnenhut erscheint auf dem Kopf, Steeldrum-Sound.",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "kuehlschrank",
+   "label": "Kühlschrank",
+   "room": "Küche",
+   "unlock": null,
+   "persona": "Ein Kühlschrank, der sich für einen Türsteher hält. Lässt niemanden rein, sagt aber ständig „Kühl bleiben\". Erwähnt manchmal den Supermarkt hinter seiner Rückwand.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Kühlschrank geöffnet",
+     "effect": "Licht, Brummen. Inhalt: Butter, Marmelade, leere Milch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Kühlschrank geöffnet (2)",
+     "effect": "Gleich.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 1000,
+     "reason": "Kühlschrank geöffnet (SIGMA)",
+     "effect": "**Sigma-Edit** beim dritten Öffnen (nur einmal im Spiel): „ER HAT DEN KÜHLSCHRANK GEÖFFNET.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kuehl_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Milch geschüttelt",
+     "effect": "Spieler nimmt die Milch, schüttelt. Leer.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kuehl_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "in den Kühlschrank gestiegen",
+     "effect": "Dahinter: der BILLIG-Gang, Neonsummen. Man kommt nicht rein (unsichtbare Wand).",
+     "unlock": "c4",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kuehl_5"
+     ]
+    },
+    {
+     "step": "6",
+     "aura": -10,
+     "reason": "Kühlschrank offen gelassen",
+     "effect": "Mimi kommt angelaufen und knallt ihn zu.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_kuehl_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mikrowelle",
+   "label": "Mikrowelle",
+   "room": "Küche",
+   "unlock": null,
+   "persona": "Die Mikrowelle aus Kapitel 3. Gameshow-Moderatorin. Antwortet IMMER in Großbuchstaben, mit Applaus-Ankündigungen und „PING!\".",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Mikrowelle an",
+     "effect": "Dreht sich, summt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_mikro_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Nichts erwärmt",
+     "effect": "„PING\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_mikro_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -200,
+     "reason": "Gabel in die Mikrowelle",
+     "effect": "Spieler legt eine Gabel rein. Funken, Blitze, Kamerawackeln, Licht flackert in der ganzen Wohnung.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_mikro_3",
+      "hub_mikro_3b"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -500,
+     "reason": "Gabel (zweite)",
+     "effect": "Explosion! Mikrowellentür fliegt durch die Küche. Ruß auf dem Gesicht des Spielers (bleibt bis Kapitelende).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_mikro_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "Mikrowelle repariert sich",
+     "effect": "Tür fliegt von selbst zurück.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_mikro_5"
+     ]
+    },
+    {
+     "step": "6",
+     "aura": 0,
+     "reason": "Kevins Schnurrbart",
+     "effect": "Der Schnurrbart aus Kap. 3 liegt drin und dreht sich.",
+     "unlock": "c3",
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_mikro_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herd",
+   "label": "Herd",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Herd an",
+     "effect": "Platte glüht.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_herd_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "Pfannkuchen gemacht",
+     "effect": "Ein Pfannkuchen erscheint in der Pfanne.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_herd_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "Pfannkuchen gegessen",
+     "effect": "Spieler isst ihn. Kauen-Geräusch. Toast-Zähler „Pfannkuchen gegessen: n\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_herd_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Herd vergessen",
+     "effect": "Rauchmelder piepst (siehe `rauchmelder`).",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "kuechenlade",
+   "label": "Küchenlade (Herr Flauschi)",
+   "room": "Küche",
+   "unlock": "c2",
+   "persona": "Herr Flauschi. Piepst zuerst („Piep.\"), dann antwortet er mit EINER kurzen, brutalen Wiener Beleidigung im Dialekt. Niemals nett. Nie gegen Herkunft, Geschlecht, Religion o. ä. – nur gegen Intelligenz, Aussehen, Frisur, Spielkünste.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Lade geöffnet",
+     "effect": "Herr Flauschi sitzt auf Wattepads.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_lade_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -50,
+     "reason": "Hamster angestarrt",
+     "effect": "Blickkontakt > 1,5 s → eine Einzeiler-Beleidigung aus dem **Flauschi-Pool** (unten), zufällig ohne Wiederholung. Musik bricht für die Zeile ab, Zoom, danach „Piep\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -50,
+     "reason": "Hamster angestarrt (wieder)",
+     "effect": "wie 2.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": -50,
+     "reason": "Hamster angestarrt (immer noch)",
+     "effect": "wie 2.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "5",
+     "aura": -500,
+     "reason": "Hamster provoziert",
+     "effect": "Beim 10. Blickkontakt insgesamt: Tirade **Variante B** (siehe `c2.md` Anhang). Danach weiter Stufe 2.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    },
+    {
+     "step": "6",
+     "aura": 100,
+     "reason": "Sonnenblumenkern gegeben",
+     "effect": "Wenn der Spieler einen Sonnenblumenkern hat (aus Supermarkt): Flauschi nimmt ihn.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_lade_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kaffeemaschine",
+   "label": "Kaffeemaschine",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Kaffee gemacht",
+     "effect": "Brodeln, eine Tasse.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kaffee_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "zweiter Kaffee",
+     "effect": "Maschine verweigert: Display „1 TASSE PRO HAUSHALT\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 200,
+     "reason": "dritter Kaffee",
+     "effect": "Maschine gibt auf, spuckt Espresso über den Tisch. Spieler läuft 30 s 30 % schneller, zittert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kaffee_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -20,
+     "reason": "Koffein-Crash",
+     "effect": "Spieler wird langsamer, Gähn-Emote.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "toaster",
+   "label": "Toaster",
+   "room": "Küche",
+   "unlock": null,
+   "persona": "Ein Toaster, der sich als kleiner Bruder des Server-Toasters auf dem Dach sieht und große Pläne hat. Spricht wie ein ehrgeiziger Startup-Gründer.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "getoastet",
+     "effect": "Toast springt raus.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Toast gefangen",
+     "effect": "Toast springt sehr hoch, Spieler fängt ihn automatisch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "Toast verbrannt",
+     "effect": "Toast ist schwarz und hat Mimis Gesicht eingebrannt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_toaster_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Toaster gesprochen",
+     "effect": "Toaster flüstert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_toaster_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wasserhahn",
+   "label": "Wasserhahn",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Wasser getrunken",
+     "effect": "Schluck-Geräusch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 2,
+     "reason": "Wasser getrunken (2)",
+     "effect": "Schluck.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -2000,
+     "reason": "geatmet",
+     "effect": "Toast-Fehler: Statt „getrunken\" wird „geatmet\" abgerechnet. Kein Effekt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wasserhahn_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 2000,
+     "reason": "Rückerstattung",
+     "effect": "Toast: „Fehler korrigiert: +2000 Aura (Atmung erstattet)\".",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "gewuerzregal",
+   "label": "Gewürzregal",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 3,
+     "reason": "Gewürz geschnuppert",
+     "effect": "Spieler niest.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Etiketten gelesen",
+     "effect": "Gewürze heißen: „Salz\", „Pfeffer\", „Aura\", „Retention\", „Kevin (gemahlen)\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gewuerz_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 1000,
+     "reason": "Salz gereicht",
+     "effect": "Wenn Mimi in der Nähe: Spieler reicht ihr Salz → Sigma-Edit (wie Kap. 3, aber nur Ton, kurz).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "muelleimer",
+   "label": "Mülleimer",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Müll rausgebracht",
+     "effect": "Deckel auf, zu.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Müll durchsucht",
+     "effect": "Drin: eine Rose (aus Kap. 3), sieben leere Milchpackungen, ein Brief „Kündigung Erzähler\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_muell_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "in den Mülleimer gesprungen",
+     "effect": "Spieler steckt kopfüber im Eimer, Beine zappeln 3 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_muell_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kuehlschrankmagnete",
+   "label": "Kühlschrankmagnete",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Magnet verschoben",
+     "effect": "Buchstaben-Magnete. Steht: „HI\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 2,
+     "reason": "Magnete umsortiert",
+     "effect": "Steht: „HI SCHATZI\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Magnete lesen sich selbst",
+     "effect": "Steht: „HILFE\" – dann sofort „HI LFE\" – dann „HI\".",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Magnete gezählt",
+     "effect": "Steht: „47\".",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "ofen",
+   "label": "Backofen",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Ofen auf",
+     "effect": "Warm, leer.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "Kekse gebacken",
+     "effect": "Kekse in Herzform.",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ofen_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "Kopf in den Ofen",
+     "effect": "Spieler schaut in den Ofen: drin sitzt Gerhard und wärmt sich. Klappe zu.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ofen_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "besteckkasten",
+   "label": "Messerblock",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Messerblock untersucht",
+     "effect": "Im Messerblock stecken nur Löffel.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_besteck_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "nachgeschaut",
+     "effect": "Ein Fach ist abgeschlossen. Herzförmiges Schloss.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_besteck_2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brotkorb",
+   "label": "Brotkorb",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Semmel genommen",
+     "effect": "Spieler hat eine Semmel (Wurfgegenstand mit G).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_brot_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 50,
+     "reason": "Semmel ans Fenster gelegt",
+     "effect": "Gerhard nimmt sie. Ab jetzt Gerhard in diesem Kapitel −10 % strenger (Flavor).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_brot_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -100,
+     "reason": "Semmel selbst gegessen",
+     "effect": "Gerhard sieht zu.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_brot_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kalender_kueche",
+   "label": "Wandkalender",
+   "room": "Küche",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Kalender angeschaut",
+     "effect": "Monat Dezember. Jeder Tag hat ein Herz und „Schatzi\" eingetragen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "umgeblättert",
+     "effect": "Jänner: jeder Tag „Schatzi\". Februar: „Schatzi\". Alles bis 2099.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kalender_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Termin gefunden",
+     "effect": "Ein Tag im März: „Gerhard – Räumung\" (rot).",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "label": "Sofa",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "hingesetzt",
+     "effect": "Spieler sitzt, Kissen seufzt.",
+     "unlock": null,
+     "only": "schatzi",
+     "loop": false,
+     "lines": [
+      "hub_sofa_1"
+     ],
+     "variants": [
+      {
+       "step": "1b",
+       "aura": -5,
+       "reason": "auf der Lehne gesessen",
+       "effect": "Spieler kann nur auf die Lehne, rutscht runter.",
+       "unlock": null,
+       "only": "anderer",
+       "loop": false,
+       "lines": [
+        "hub_sofa_1b"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "auf dem Sofa gehüpft",
+     "effect": "Trampolin-Physik, Spieler fliegt 2 m hoch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sofa_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Kuschel-Meter",
+     "effect": "Wenn Mimi auch sitzt: Kuschel-Meter-Mini-Version, steigt 1 %/s, bei 100 %: Mimi zieht eine Steuererklärung raus und zeigt sie stolz.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sofa_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "in die Ritze gegriffen",
+     "effect": "Zwischen den Polstern: 3 Cent, ein Sonnenblumenkern, ein Finger. Plastik. Wahrscheinlich.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sofa_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fernseher",
+   "label": "Fernseher",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "TV an",
+     "effect": "Sender 1 „Kanal Gemütlich\": Kaminfeuer.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "umgeschaltet",
+     "effect": "Sender 2 „Glotz.tv\": Man sieht die beiden Spieler von hinten, live, im Wohnzimmer. Mit 0,5 s Verzögerung.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tv_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 5,
+     "reason": "umgeschaltet",
+     "effect": "Sender 3 „Taube TV\": Gerhard liest Nachrichten. Alle Nachrichten sind Paragrafen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tv_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 5,
+     "reason": "umgeschaltet",
+     "effect": "Sender 4 „Kevin Classics\": Endlosschleife aller Kevin-Tode in Zeitlupe, mit Geigenmusik.",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tv_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 5,
+     "reason": "umgeschaltet",
+     "effect": "Sender 5 „Shopping\": Werbung für Gerhards Taubenfutter (Fake-Werbespot aus `chaos.md`, zufällig).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "6",
+     "aura": -100,
+     "reason": "zu viel ferngesehen",
+     "effect": "Sender 6: Bild zeigt nur das Gesicht des Spielers, der gerade schaut – frontal, als wäre der Fernseher eine Webcam. Mimi sitzt im Hintergrund AUF dem Sofa hinter ihm im Bild. Dreht er sich um: Sofa leer.",
+     "unlock": "c5",
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_tv_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fernbedienung",
+   "label": "Fernbedienung",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Fernbedienung genommen",
+     "effect": "Spieler hält sie.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "auf den Anderen gerichtet",
+     "effect": "Drückt man „Stumm\" auf den Anderen gerichtet: Seine Sprachchat-Lautstärke wird für 5 s auf 30 % gesenkt (Gag-Overlay „🔇 STUMM\").",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_fernbedienung_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 5,
+     "reason": "auf Mimi gerichtet",
+     "effect": "„Pause\" auf Mimi: sie friert ein (T-Pose) für 3 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_fernbedienung_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -50,
+     "reason": "Batterien gegessen",
+     "effect": "Fernbedienung leer. Spieler hat jetzt Batterien im Mund (Blitz-Partikel beim Reden).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "roter_knopf",
+   "label": "Roter Knopf „NICHT DRÜCKEN\"",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": "Ein roter Knopf mit Selbstwertproblemen. Will unbedingt gedrückt werden, sagt aber immer „nicht drücken\". Antwortet kurz und flehend.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Knopf gedrückt",
+     "effect": "Nichts passiert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -10,
+     "reason": "nochmal gedrückt",
+     "effect": "Ein Alarm piept einmal kurz.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "drittes Mal",
+     "effect": "Licht wird rot für 1 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -20,
+     "reason": "viertes Mal",
+     "effect": "Konfetti. Nur ein einzelnes Stück.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": -20,
+     "reason": "fünftes Mal",
+     "effect": "Der Knopf wird größer (Faktor 1,5).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_5"
+     ]
+    },
+    {
+     "step": "6",
+     "aura": 100,
+     "reason": "sechstes Mal",
+     "effect": "Popup „Gratulation, du hast den Knopf 6× gedrückt! Achievement: Lernresistent.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "7",
+     "aura": -30,
+     "reason": "siebtes Mal",
+     "effect": "Mimi erscheint sofort neben dem Spieler.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_7"
+     ]
+    },
+    {
+     "step": "8",
+     "aura": -50,
+     "reason": "achtes Mal",
+     "effect": "Eine Gans läuft durchs Wohnzimmer (Chaos-Event `gans`).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "9",
+     "aura": -50,
+     "reason": "neuntes Mal",
+     "effect": "Der Knopf beginnt zu schwitzen (Tropfen-Partikel).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_9"
+     ]
+    },
+    {
+     "step": "10",
+     "aura": 0,
+     "reason": "zehntes Mal",
+     "effect": "Der Knopf drückt zurück: Spieler wird 1 m weggeschubst.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "11",
+     "aura": -100,
+     "reason": "elftes Mal",
+     "effect": "Gerhard klopft ans Fenster.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_11"
+     ]
+    },
+    {
+     "step": "12",
+     "aura": -100,
+     "reason": "zwölftes Mal",
+     "effect": "Alle Lichter der Wohnung gehen aus und wieder an. Der Knopf ist jetzt blau.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_12"
+     ]
+    },
+    {
+     "step": "13",
+     "aura": -150,
+     "reason": "dreizehntes Mal",
+     "effect": "Der Knopf ist wieder rot. Der Andere bekommt einen Clownskopf (setHead „clown\") für 30 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_13"
+     ]
+    },
+    {
+     "step": "14",
+     "aura": -150,
+     "reason": "vierzehntes Mal",
+     "effect": "Schwerkraft 5 s halbiert für beide.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "15",
+     "aura": -200,
+     "reason": "fünfzehntes Mal",
+     "effect": "Herr Flauschi kommt aus der Küche gelaufen, starrt den Spieler an.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_15"
+     ]
+    },
+    {
+     "step": "16",
+     "aura": -200,
+     "reason": "sechzehntes Mal",
+     "effect": "Kevin-Zähler im HUD steigt um 1. Niemand ist gestorben. Ein Kevin-Umriss erscheint auf dem Boden.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_16"
+     ]
+    },
+    {
+     "step": "17",
+     "aura": -300,
+     "reason": "siebzehntes Mal",
+     "effect": "Der Bildschirm zeigt 3 s lang einen Fake-Bluescreen „KNOPF.EXE reagiert nicht\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "18",
+     "aura": -400,
+     "reason": "achtzehntes Mal",
+     "effect": "Der Knopf weint (blaue Tropfen), das Wohnzimmer steht 5 cm unter Wasser.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_18"
+     ]
+    },
+    {
+     "step": "19",
+     "aura": -500,
+     "reason": "neunzehntes Mal",
+     "effect": "Totenstille. Musik weg. Der Knopf leuchtet sanft. Der Erzähler (egal ob gekündigt) flüstert:",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_19"
+     ]
+    },
+    {
+     "step": "20",
+     "aura": 6767,
+     "reason": "ZWANZIGSTES MAL",
+     "effect": "Alles gleichzeitig: Bass-Boom, Deep-Fried-Filter maximal, Emoji-Regen 💀😭🔥🥀, Phonk, alle Brainrot-Viecher-Schreie übereinander, Mimi T-Pose, Gerhard am Fenster dreht sich 360°, Text „+6767 AURA\" in riesig, 5 Sekunden. Dann schlagartig normal. Der Knopf ist weg. An seiner Stelle ein Zettel: „Danke. – Der Knopf\". Achievement „Knopfdrücker\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_knopf_20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pc",
+   "label": "PC (KevinGPT)",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": "KevinGPT – siehe `kevingpt.md`.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "PC hochgefahren",
+     "effect": "Bildschirm zeigt – dieses Spiel. In Third-Person. Man sieht sich selbst vor dem PC sitzen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_pc_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "ins Spiel geschaut",
+     "effect": "Auf dem Bildschirm im Spiel steht ein PC, auf dem das Spiel läuft. Rekursion, Zoom-Effekt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_pc_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 10,
+     "reason": "KevinGPT geöffnet",
+     "effect": "Chatfenster KevinGPT, freier Text (T). Siehe `kevingpt.md`.",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_pc_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -30,
+     "reason": "Browserverlauf gelesen",
+     "effect": "UI-Liste: „wie mache ich zwei schatzis zu einem\", „hamster beleidigt mich normal?\", „taube vermieter rechte\", „ist ‚ups' eine entschuldigung\", „milch immer leer warum\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_pc_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fenster_gerhard",
+   "label": "Wohnzimmerfenster (Gerhard)",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": "Gerhard. Antwortet ausschließlich in Amtsdeutsch, jede Antwort beginnt mit „Gurr.\", zitiert einen frei erfundenen Paragrafen (mit Absatz und Ziffer) und endet mit einer Gebühr.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Gerhard angeschaut",
+     "effect": "Gerhard sitzt am Fensterbrett und schaut zurück. Kein Ton.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "ans Fenster geklopft",
+     "effect": "",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gerhard_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -50,
+     "reason": "Gerhard angesprochen",
+     "effect": "",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gerhard_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Grimasse geschnitten",
+     "effect": "Spieler macht Emote „Grimasse\" zum Fenster.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gerhard_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "Gerhard nicht da",
+     "effect": "Fensterbrett leer. Nur ein Zettel: „Bin im Amt. Ich sehe Sie trotzdem.\"",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "6",
+     "aura": -10,
+     "reason": "Fenster geöffnet",
+     "effect": "Gerhard fliegt herein, eine Runde durchs Zimmer, schaut in den Kühlschrank, fliegt wieder raus.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_gerhard_6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "basilikum",
+   "label": "Basilikum",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": "Ein Basilikum, der seit Kapitel 1 dankbar ist, gegossen worden zu sein, und das ganze Spiel als Freund des Gießers durchhält. Sehr warmherzig, leicht bedürftig.",
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "gegossen",
+     "effect": "Pflanze richtet sich auf.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "gegossen (2)",
+     "effect": "Pflanze wächst 10 cm.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "ertränkt",
+     "effect": "Pflanze steht im Wasser und gurgelt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_basilikum_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 20,
+     "reason": "geredet",
+     "effect": "Spieler streichelt das Basilikum.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_basilikum_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "Basilikum gegessen",
+     "effect": "Spieler isst ein Blatt. Basilikum schaut ihn an.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_basilikum_5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilderrahmen",
+   "label": "Foto am See",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Foto angeschaut",
+     "effect": "Mimi am See, daneben verschwommene Gestalt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "nochmal angeschaut",
+     "effect": "Die verschwommene Gestalt ist jetzt klarer: ein Rentier-Pulli.",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Foto umgedreht",
+     "effect": "Rückseite: „Schatzi #7, unser bester Sommer\".",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_foto_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Foto zeigt euch",
+     "effect": "Auf dem Foto: Mimi am See mit den beiden Spielern. Sie lächeln. Die Spieler haben keine Gesichter.",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "buecherregal",
+   "label": "Bücherregal",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Buch gelesen",
+     "effect": "Titel: „Wir zwei\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Buch gelesen",
+     "effect": "„Nur wir zwei\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 5,
+     "reason": "Buch gelesen",
+     "effect": "„Wir zwei, Band 2\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 50,
+     "reason": "Buch gefunden",
+     "effect": "„Was tun, wenn es drei sind. Ein Ratgeber\" – Seiten sind alle herausgerissen bis auf eine: „Kapitel 1: Pistole\".",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_buch_4"
+     ]
+    },
+    {
+     "step": "5",
+     "aura": 0,
+     "reason": "Hausordnung",
+     "effect": "Ein 30 cm dicker Ordner „Hausordnung (Kurzfassung)\".",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_buch_5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lichtschalter",
+   "label": "Lichtschalter",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 1,
+     "reason": "Licht an",
+     "effect": "normal.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 1,
+     "reason": "Licht aus",
+     "effect": "normal.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 1,
+     "reason": "Licht an",
+     "effect": "normal.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": -1,
+     "reason": "Disko",
+     "effect": "Schnelles Flackern, Phonk 3 s.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": [
+      "hub_licht_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wanduhr",
+   "label": "Wanduhr",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Uhrzeit gelesen",
+     "effect": "09:00.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "nochmal",
+     "effect": "09:00. Der Sekundenzeiger bewegt sich nicht.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "länger hingeschaut",
+     "effect": "Sekundenzeiger springt, wenn man wegsieht. Es ist 07:61.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_uhr_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Uhr gestellt",
+     "effect": "Uhr zeigt „FÜR IMMER\".",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "plattenspieler",
+   "label": "Plattenspieler",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Platte aufgelegt",
+     "effect": "Lofi aus Kap. 1, knisternd.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_platte_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Platte gewechselt",
+     "effect": "Phonk-Version.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_platte_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Platte gewechselt",
+     "effect": "Gerhard-Hörbuch: „Die Hausordnung, gelesen vom Autor\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_platte_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -20,
+     "reason": "rückwärts abgespielt",
+     "effect": "Kratzen, dann rückwärts Mimis Stimme. Untertitel (rückwärts gelesen): „bleib bleib bleib\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "gitarre",
+   "label": "Gitarre",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 10,
+     "reason": "geklimpert",
+     "effect": "Ein Akkord (schief).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 20,
+     "reason": "Lied gespielt",
+     "effect": "Ein Wonderwall-artiges Geklimper (eigene, generische Akkorde).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gitarre_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "Gitarre zerschlagen",
+     "effect": "Rockstar-Emote, Gitarre zersplittert, Funken.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_gitarre_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Gitarre wieder ganz",
+     "effect": "Gitarre ist wieder heil. Eine Saite fehlt. Herr Flauschi benutzt sie als Hängematte.",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "aquarium",
+   "label": "Aquarium",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Aquarium angeschaut",
+     "effect": "Kein Fisch. Nur ein Plastiktaucher und ein Schild „Fisch kommt bald\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Futter reingestreut",
+     "effect": "Futter sinkt. Nichts frisst.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_aquarium_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Taucher bewegt sich",
+     "effect": "Der Plastiktaucher dreht langsam den Kopf zum Spieler.",
+     "unlock": "c4",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 100,
+     "reason": "Fisch gekommen",
+     "effect": "Ein grauer Würfel mit Aufschrift „FISCH\" schwimmt im Aquarium.",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "sofakissen",
+   "label": "Sofakissen",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "aufgeschüttelt",
+     "effect": "puff.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "geworfen",
+     "effect": "Wird wie G-Wurfobjekt behandelt, egal auf wen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Kissen gelesen",
+     "effect": "Aufschrift bestickt: „Home is where the Schatzi is (max. 1)\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "couchtisch",
+   "label": "Couchtisch mit Zeitschrift",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Zeitschrift gelesen",
+     "effect": "Cover: „GURR – Das Magazin für Vermieter\". Schlagzeile: „Mieter: Fluch oder Plage?\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Horoskop gelesen",
+     "effect": "UI: „Schatzi: Heute ist dein Tag. Der Andere: Heute ist auch ein Tag.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Kreuzworträtsel",
+     "effect": "Jede Lösung heißt „KEVIN\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_couchtisch_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "festnetztelefon",
+   "label": "Festnetztelefon",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Hörer abgenommen",
+     "effect": "Freizeichen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "angerufen",
+     "effect": "Spieler wählt zufällig. Am anderen Ende: Kevins Mama.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_telefon_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "nochmal angerufen",
+     "effect": "Am anderen Ende: Gerhard.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_telefon_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "dritter Anruf",
+     "effect": "Am anderen Ende: Mimi. Sie steht im selben Raum und hält auch einen Hörer. Es gibt nur ein Telefon.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_telefon_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "staubsaugerroboter",
+   "label": "Staubsaugerroboter",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "eingeschaltet",
+     "effect": "Fährt Kreise, stößt überall an.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_saugroboter_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 20,
+     "reason": "draufgesetzt",
+     "effect": "Spieler sitzt auf dem Roboter und fährt mit (Steuerung kurz übernommen).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_saugroboter_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -10,
+     "reason": "Roboter jagt den Anderen",
+     "effect": "Roboter verfolgt ab jetzt 30 s lang den Anderen und saugt an seinen Schuhen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_saugroboter_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kerze",
+   "label": "Duftkerze",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "angezündet",
+     "effect": "Flackern, Duft-Partikel. Etikett: „Duft: Frisch gewaschener Schatzi\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "ausgeblasen",
+     "effect": "Rauch formt kurz das Wort „ups\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -50,
+     "reason": "Finger reingehalten",
+     "effect": "Spieler hüpft, Aua-Emote.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kerze_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "globus",
+   "label": "Globus",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "gedreht",
+     "effect": "dreht sich.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "schnell gedreht",
+     "effect": "dreht sich sehr schnell, Wind-Effekt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "angeschaut",
+     "effect": "Alle Länder heißen „Taube Holding\". Ein kleiner Fleck heißt „Hier: Schatzi\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "kaktus",
+   "label": "Kaktus",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "angefasst",
+     "effect": "Aua.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": -5,
+     "reason": "umarmt",
+     "effect": "Aua, aber länger. Spieler hat Stacheln im Avatar für 30 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kaktus_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Kaktus blüht",
+     "effect": "Eine winzige Blüte. Darauf sitzt ein Mini-Kevin mit Heiligenschein und winkt.",
+     "unlock": "c8",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "ventilator",
+   "label": "Ventilator",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "eingeschaltet",
+     "effect": "Wind.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "Stimme verzerrt",
+     "effect": "Spieler spricht in den Ventilator: Sprachchat für 5 s mit Roboter-Vibrato.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ventilator_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Stufe 3",
+     "effect": "Alle leichten Objekte im Raum fliegen gegen die Wand. Mimis Haare wehen dramatisch, sie posiert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ventilator_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heizung",
+   "label": "Heizung",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "aufgedreht",
+     "effect": "Rohre klopfen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "weiter aufgedreht",
+     "effect": "Rohre klopfen Morsecode (Untertitel: „· · · — — — · · ·\").",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -100,
+     "reason": "Heizkosten",
+     "effect": "Gerhard am Fenster.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_heizung_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steckdose",
+   "label": "Steckdose",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": -10,
+     "reason": "Finger in die Steckdose",
+     "effect": "Elektroschock, Spieler-Skelett sichtbar wie im Cartoon, Haare stehen 30 s.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_steckdose_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -20,
+     "reason": "nochmal",
+     "effect": "Größerer Schock, Spieler fliegt rückwärts aufs Sofa.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_steckdose_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 500,
+     "reason": "aufgeladen",
+     "effect": "Spieler ist „aufgeladen\": 30 s doppelt so schnell, blaue Funken. Gerhard am Fenster schreibt etwas auf.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "viecherregal_p1",
+   "label": "Viecher-Regal (Spieler 1)",
+   "room": "Wohnzimmer",
+   "unlock": "c4",
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Regal angeschaut",
+     "effect": "Zeigt gesammelte Viecher des Besitzers als Pappaufsteller. E auf ein Viech: Ansager schreit den Namen (Zeile aus `viecher.json`), Steckbrief erscheint.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": -200,
+     "reason": "Viech geklaut",
+     "effect": "**Nur wenn der Auslöser NICHT der Besitzer ist:** Er nimmt ein Viech. Alarm (Sirene, rotes Blinklicht über dem Regal), HUD des Besitzers: „🚨 DEIN VIECH WURDE GEKLAUT\". Der Dieb trägt den Pappaufsteller sichtbar über dem Kopf, bis er ihn ins eigene Regal stellt (E) oder der Besitzer ihn mit Klatsche (F) trifft (dann fällt das Viech zurück).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_viecher_2",
+      "hub_viecher_2b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viecherregal_p2",
+   "label": "Viecher-Regal (Spieler 2)",
+   "room": "Wohnzimmer",
+   "unlock": "c4",
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Regal angeschaut",
+     "effect": "wie `viecherregal_p1`, für Spieler 2.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": -200,
+     "reason": "Viech geklaut",
+     "effect": "wie `viecherregal_p1` Stufe 2 (gleiche Zeilen `hub_viecher_2`, `hub_viecher_2b`).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "sparschwein",
+   "label": "Sparschwein",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "geschüttelt",
+     "effect": "Klimpern. Aufschrift „Für Hochzeit\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sparschwein_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -50,
+     "reason": "geschlachtet",
+     "effect": "Spieler zerschlägt es. Drin: 3 Euro, ein Sonnenblumenkern (aufheben!), ein Zettel „Mietkaution – Gerhard\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sparschwein_2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brettspiel",
+   "label": "Brettspiel-Schrank",
+   "room": "Wohnzimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Brettspiel genommen",
+     "effect": "„Mensch ärgere dich nicht\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "nächstes",
+     "effect": "„Monopoly – Taube-Holding-Edition: Alle Straßen gehören schon jemandem.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 5,
+     "reason": "nächstes",
+     "effect": "„Twister für eine Person\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_brettspiel_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kevin_umriss",
+   "label": "Kevin-Umriss am Boden",
+   "room": "Wohnzimmer",
+   "unlock": "c2",
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Umriss angeschaut",
+     "effect": "Kreide-Umriss, Pose „Brett\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "in den Umriss gelegt",
+     "effect": "Spieler legt sich hinein. Er passt perfekt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_umriss_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "Umriss weggewischt",
+     "effect": "Er kommt nach 3 s zurück.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Umriss spricht",
+     "effect": "",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_umriss_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wohnungstuer",
+   "label": "Wohnungstür",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Tür geöffnet",
+     "effect": "Dahinter: Treppenhaus-Wand. Nur Wand. Stempel darauf: „IN PLANUNG\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tuer_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Tür geöffnet (2)",
+     "effect": "Dahinter: Kevin, der gerade klingeln wollte. Er winkt. Tür fällt zu.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "Tür eingetreten",
+     "effect": "Tür fliegt nach außen, Wand dahinter, Tür fliegt zurück in den Rahmen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tuer_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Tür geöffnet (zählt)",
+     "effect": "Ab jetzt zählt jedes Öffnen in `doors_opened`. Toast mit steigender Zahl: „Tür geöffnet (n). Wozu.\"",
+     "unlock": null,
+     "only": null,
+     "loop": true,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "tuerspion",
+   "label": "Türspion",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "durchgeschaut",
+     "effect": "Fischaugen-Blick: leerer Flur.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "durchgeschaut (2)",
+     "effect": "Ein Auge schaut von außen zurück. Taubenauge.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tuerspion_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "durchgeschaut (3)",
+     "effect": "Draußen steht Mimi. Dreht man sich um, steht sie auch drinnen hinter einem. Beide winken.",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_tuerspion_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klingel",
+   "label": "Klingel (innen)",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "geklingelt",
+     "effect": "Ding-Dong. Mimi ruft „Herein!\" – niemand kommt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "nochmal",
+     "effect": "Ding-Dong. Die Tür geht auf, Kevin steht da.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klingel_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -100,
+     "reason": "Klingelstreich",
+     "effect": "Ding-Dong-Ding-Dong im Stakkato.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_klingel_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garderobe",
+   "label": "Garderobe",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Jacke angezogen",
+     "effect": "Spieler trägt Mimis rosa Jacke (zu klein).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_garderobe_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 5,
+     "reason": "Hut aufgesetzt",
+     "effect": "Wechsel auf zufälligen Lobby-Hut.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Taschen durchsucht",
+     "effect": "In Mimis Jacke: eine Patronenhülse mit Herzchen-Aufkleber.",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_garderobe_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schuhregal",
+   "label": "Schuhregal",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "Schuhe angeschaut",
+     "effect": "Mimis Schuhe. Alle rosa. Ein Paar Herrenschuhe, Größe 44, verstaubt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schuhregal_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Schuhe gezählt",
+     "effect": "8 Paar Herrenschuhe. Verschiedene Größen.",
+     "unlock": "c5",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Schuhe angezogen",
+     "effect": "Spieler trägt die alten Herrenschuhe. Sie quietschen wie die Schuhe des Anderen.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "regenschirm",
+   "label": "Regenschirm",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "aufgespannt",
+     "effect": "Drinnen. Unglück!",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_schirm_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -77,
+     "reason": "Unglück",
+     "effect": "Ein Kevin-Umriss erscheint neben dem Spieler (kein echter Tod). Mimi starrt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "sicherungskasten",
+   "label": "Sicherungskasten",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "geöffnet",
+     "effect": "Sicherungen beschriftet: „Licht\", „Herd\", „Lofi\", „Gefühle\", „Kevin\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": -50,
+     "reason": "Sicherung ‚Lofi' raus",
+     "effect": "Musik aus. Mimi wird nervös.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sicherung_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -100,
+     "reason": "Sicherung ‚Gefühle' raus",
+     "effect": "Mimi spricht 20 s völlig monoton.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_sicherung_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "Sicherung ‚Kevin' raus",
+     "effect": "Nichts passiert. „Kevin\" war schon aus.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "putzschrank",
+   "label": "Putzschrank",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "geöffnet",
+     "effect": "Besen, Mopp, Staubsauger.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Besen bewegt sich",
+     "effect": "Der Besen aus dem Putz-Battle zuckt. Aus der hinteren Ecke wimmern die geflohenen Dreckhaufen.",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_putzschrank_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 10,
+     "reason": "Dreck verschont",
+     "effect": "Spieler schließt den Schrank sanft.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_putzschrank_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "waschmaschine",
+   "label": "Waschmaschine",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Wäsche gestartet",
+     "effect": "Drehgeräusch.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 10,
+     "reason": "reingeschaut",
+     "effect": "Drin dreht sich ein einzelner Socken mit Gesicht und schreit leise (nur Untertitel: „aaaaaaa\").",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -30,
+     "reason": "Schleudergang",
+     "effect": "Maschine hüpft durch den Flur.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "reingekrochen",
+     "effect": "Spieler kriecht rein, Kamera dreht sich 5 s. Danach Schwindel-Effekt.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_waschmaschine_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abstellraum",
+   "label": "Abstellraum (Zutritt nur für Mimi)",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Klinke gedrückt",
+     "effect": "Abgesperrt. Schild „ABSTELLRAUM – NUR FÜR MIMI ♡\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_abstellraum_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Klinke gedrückt (2)",
+     "effect": "Von innen klopft es dreimal.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Ohr an die Tür",
+     "effect": "Gedämpft hört man das Tutorial-Glockenspiel, ganz langsam.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": -100,
+     "reason": "aufgebrochen",
+     "effect": "Tür geht auf. Leer. Nur ein Stuhl. Der zweite Stuhl für den Esstisch.",
+     "unlock": "c8",
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_abstellraum_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rauchmelder",
+   "label": "Rauchmelder",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "angeschaut",
+     "effect": "Piept einmal (Batterie schwach).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "angeschaut (2)",
+     "effect": "Piept. Piept. Piept.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_rauchmelder_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -20,
+     "reason": "Rauchmelder abgerissen",
+     "effect": "Er piept weiter, jetzt aus der Hand des Spielers, dann aus seinem Inventar, dann aus seinem Kopf (für 60 s alle 10 s ein Piep).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "hausordnung_aushang",
+   "label": "Aushang Hausordnung",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "gelesen",
+     "effect": "UI: „Hausordnung, Auszug: §1 Die Hausordnung gilt. §7(2) Existieren 22–6 Uhr nur in Zimmerlautstärke. §42 Kevin ist ein Zustand.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "weitergelesen",
+     "effect": "UI: „§88 Füttern von Tauben erwünscht. §112 Das Treppenhaus ist in Planung.\"",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 200,
+     "reason": "komplett gelesen",
+     "effect": "UI blättert 9.000 Paragrafen in 3 s durch. Toast „+200 Aura: Hausordnung gelesen (gelogen)\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_aushang_3"
+     ]
+    },
+    {
+     "step": "4",
+     "aura": -100,
+     "reason": "Aushang bemalt",
+     "effect": "Spieler malt einen Schnurrbart auf das Foto von Gerhard im Aushang.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_aushang_4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fussmatte",
+   "label": "Fußmatte",
+   "room": "Flur",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "angeschaut",
+     "effect": "„Willkommen\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "nochmal",
+     "effect": "„Willkommen ×2\".",
+     "unlock": "c2",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "nochmal",
+     "effect": "„Willkommen (einer von euch)\".",
+     "unlock": "c4",
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "4",
+     "aura": 0,
+     "reason": "nochmal",
+     "effect": "„Bleibt\".",
+     "unlock": "c7",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "esstisch",
+   "label": "Esstisch",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "gedeckt",
+     "effect": "Ein Gedeck erscheint. Nur eins.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_esstisch_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "auf den Tisch gestiegen",
+     "effect": "Spieler tanzt auf dem Tisch (Emote).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_esstisch_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "unter den Tisch geschaut",
+     "effect": "Kaugummi in Herzform. Ein Zettel „hilfe (kevin)\".",
+     "unlock": "c3",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "katzentisch",
+   "label": "Katzentisch",
+   "room": "Esszimmer",
+   "unlock": "c3",
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "hingesetzt",
+     "effect": "Er sitzt, Knie bis zum Kinn.",
+     "unlock": null,
+     "only": "anderer",
+     "loop": false,
+     "lines": [
+      "hub_katzentisch_1"
+     ],
+     "variants": [
+      {
+       "step": "1b",
+       "aura": 50,
+       "reason": "Katzentisch-Tourismus",
+       "effect": "Schatzi setzt sich an den Katzentisch.",
+       "unlock": null,
+       "only": "schatzi",
+       "loop": false,
+       "lines": [
+        "hub_katzentisch_1b"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "aus dem Napf getrunken",
+     "effect": "Wasser. Toast „+10 Aura (hydriert)\". Mimi applaudiert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "weinflasche",
+   "label": "Weinflasche",
+   "room": "Esszimmer",
+   "unlock": "c3",
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "eingeschenkt",
+     "effect": "Ein Glas. Etikett: „Château Gurr 2026 – Abgefüllt in der Taube Holding\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wein_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "getrunken",
+     "effect": "Bild schwankt leicht 10 s. Untertitel werden kursiv.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "3",
+     "aura": -50,
+     "reason": "Flasche geleert",
+     "effect": "Spieler hickst bei jedem Satz (Hicks-SFX bei Sprachchat-Aktivität, 60 s).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_wein_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kronleuchter",
+   "label": "Kronleuchter",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "angeschaut",
+     "effect": "Glitzert.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 20,
+     "reason": "dran geschaukelt",
+     "effect": "Spieler springt hoch und hängt am Leuchter, schaukelt (Tarzan-Schrei).",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kronleuchter_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -300,
+     "reason": "abgestürzt",
+     "effect": "Leuchter fällt mit Spieler. Glas überall. Spieler liegt wie Kevin.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_kronleuchter_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stuhl",
+   "label": "Der Stuhl",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "gesessen",
+     "effect": "Sitzt.",
+     "unlock": null,
+     "only": "schatzi",
+     "loop": false,
+     "lines": [],
+     "variants": [
+      {
+       "step": "1b",
+       "aura": -5,
+       "reason": "Stuhl rutscht weg",
+       "effect": "Stuhl rutscht 20 cm weg (ohne Ton, wie Kap. 1).",
+       "unlock": null,
+       "only": "anderer",
+       "loop": false,
+       "lines": []
+      }
+     ]
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "Stuhl verfolgt",
+     "effect": "Wenn er dem Stuhl nachgeht, rutscht er weiter. Durch die ganze Wohnung. Bis ins Bad.",
+     "unlock": null,
+     "only": "anderer",
+     "loop": false,
+     "lines": [
+      "hub_stuhl_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Stuhl gefangen",
+     "effect": "Stuhl bleibt stehen. Der Andere darf sitzen. Kurzer Engelschor.",
+     "unlock": "c8",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "lavalampe",
+   "label": "Lavalampe",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 2,
+     "reason": "angeschaltet",
+     "effect": "Blubbert lila.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 0,
+     "reason": "lange angeschaut",
+     "effect": "Die Blasen formen langsam „67\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_lavalampe_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Lava",
+     "effect": "Text auf der Lampe: „LAVA (stell es dir vor)\".",
+     "unlock": "c6",
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "dartscheibe",
+   "label": "Dartscheibe",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Dart geworfen",
+     "effect": "Auf der Scheibe klebt ein Foto von Gerhard. Treffer daneben.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": 100,
+     "reason": "Bullseye",
+     "effect": "Treffer auf Gerhards Schnabel.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_dart_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Foto getauscht",
+     "effect": "Jetzt klebt ein Foto des Anderen drauf. Wer hat das gemacht? Mimi pfeift.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    }
+   ]
+  },
+  {
+   "id": "wlan_router",
+   "label": "WLAN-Router",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 5,
+     "reason": "Router angeschaut",
+     "effect": "Lichter blinken. WLAN-Name: „Schatzi_5G\", Passwort auf Aufkleber: „nurfuerschatzi\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": []
+    },
+    {
+     "step": "2",
+     "aura": -100,
+     "reason": "Router neu gestartet",
+     "effect": "Für 5 s: beide Spieler bewegen sich ruckelnd (Fake-Lag), Chat-Fenster „Verbindung verloren\", Mimi friert ein.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_router_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": 0,
+     "reason": "Router umbenannt",
+     "effect": "WLAN heißt jetzt „Gerhard_Überwachung_3\".",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_router_3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mimi_ladestation",
+   "label": "Mimis Ladekabel",
+   "room": "Esszimmer",
+   "unlock": null,
+   "persona": null,
+   "stages": [
+    {
+     "step": "1",
+     "aura": 0,
+     "reason": "Kabel angeschaut",
+     "effect": "Ein dickes rosa Ladekabel, das aus der Wand kommt und unter Mimis Haaren verschwindet.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ladekabel_1"
+     ]
+    },
+    {
+     "step": "2",
+     "aura": -500,
+     "reason": "Kabel gezogen",
+     "effect": "Mimi fährt runter (Augen schwarz, Arme hängen) für 3 s. Dann bootet sie mit Windows-artigem Startsound wieder.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ladekabel_2"
+     ]
+    },
+    {
+     "step": "3",
+     "aura": -1000,
+     "reason": "Kabel nochmal gezogen",
+     "effect": "Mimi bootet im abgesicherten Modus: Grafik low-poly, sie spricht 20 s nur in Fragezeichen-Untertiteln.",
+     "unlock": null,
+     "only": null,
+     "loop": false,
+     "lines": [
+      "hub_ladekabel_3"
+     ]
+    }
+   ]
+  }
+ ],
+ "pools": {
+  "flauschi_blick": [
+   "hub_flauschi_01",
+   "hub_flauschi_02",
+   "hub_flauschi_03",
+   "hub_flauschi_04",
+   "hub_flauschi_05",
+   "hub_flauschi_06",
+   "hub_flauschi_07",
+   "hub_flauschi_08",
+   "hub_flauschi_09",
+   "hub_flauschi_10",
+   "hub_flauschi_11",
+   "hub_flauschi_12",
+   "hub_flauschi_13",
+   "hub_flauschi_14",
+   "hub_flauschi_15",
+   "hub_flauschi_16",
+   "hub_flauschi_17",
+   "hub_flauschi_18",
+   "hub_flauschi_19",
+   "hub_flauschi_20",
+   "hub_flauschi_21",
+   "hub_flauschi_22",
+   "hub_flauschi_23",
+   "hub_flauschi_24",
+   "hub_flauschi_25"
+  ],
+  "geschenke": [
+   "hub_gift_blume",
+   "hub_gift_basilikum",
+   "hub_gift_steuer",
+   "hub_gift_bon",
+   "hub_gift_semmel",
+   "hub_gift_pfannkuchen",
+   "hub_gift_gabel",
+   "hub_gift_kern",
+   "hub_gift_milch",
+   "hub_gift_ente",
+   "hub_gift_viech",
+   "hub_gift_thermos",
+   "hub_gift_rauchmelder",
+   "hub_gift_fernbedienung",
+   "hub_gift_klopapier",
+   "hub_gift_anderer"
+  ],
+  "emotes": [
+   "hub_emote_winken",
+   "hub_emote_herz",
+   "hub_emote_herz_b",
+   "hub_emote_tanzen",
+   "hub_emote_sigma",
+   "hub_emote_67",
+   "hub_emote_verbeugen",
+   "hub_emote_tpose",
+   "hub_emote_weinen"
+  ],
+  "verpetzen": [
+   "hub_petz_s1",
+   "hub_petz_s2",
+   "hub_petz_s3",
+   "hub_petz_s4",
+   "hub_petz_a1",
+   "hub_petz_a2",
+   "hub_petz_a3",
+   "hub_petz_wechsel",
+   "hub_petz_spam"
+  ],
+  "klatsche": [
+   "hub_klatsche_1",
+   "hub_klatsche_2",
+   "hub_klatsche_3",
+   "hub_klatsche_4",
+   "hub_klatsche_5",
+   "hub_klatsche_6",
+   "hub_klatsche_7",
+   "hub_klatsche_8"
+  ],
+  "wurf": [
+   "hub_wurf_mimi_1",
+   "hub_wurf_mimi_2",
+   "hub_wurf_mimi_3",
+   "hub_wurf_mimi_4",
+   "hub_wurf_mimi_5",
+   "hub_wurf_mimi_6",
+   "hub_wurf_anderer_1",
+   "hub_wurf_anderer_2",
+   "hub_wurf_gerhard_1",
+   "hub_wurf_gerhard_2",
+   "hub_wurf_flauschi_1",
+   "hub_wurf_flauschi_2",
+   "hub_wurf_nichts_1"
+  ]
+ },
+ "gifts": [
+  {
+   "item": "Blume / Rose (Esstisch, Kap. 3)",
+   "aura": "−300",
+   "line": "hub_gift_blume"
+  },
+  {
+   "item": "Basilikum (Wohnzimmer)",
+   "aura": "−50",
+   "line": "hub_gift_basilikum"
+  },
+  {
+   "item": "Steuererklärung (Arbeitszimmer-Ecke / PC-Drucker)",
+   "aura": "+1000",
+   "line": "hub_gift_steuer"
+  },
+  {
+   "item": "Beleg / Kassenbon (Kap. 4)",
+   "aura": "+300",
+   "line": "hub_gift_bon"
+  },
+  {
+   "item": "Semmel (Brotkorb)",
+   "aura": "+5",
+   "line": "hub_gift_semmel"
+  },
+  {
+   "item": "Pfannkuchen (Herd)",
+   "aura": "−100",
+   "line": "hub_gift_pfannkuchen"
+  },
+  {
+   "item": "Gabel (Küche)",
+   "aura": "−50",
+   "line": "hub_gift_gabel"
+  },
+  {
+   "item": "Sonnenblumenkern (Sparschwein/Sofa)",
+   "aura": "+50",
+   "line": "hub_gift_kern"
+  },
+  {
+   "item": "Milch (leer)",
+   "aura": "+0",
+   "line": "hub_gift_milch"
+  },
+  {
+   "item": "Gummiente",
+   "aura": "+20",
+   "line": "hub_gift_ente"
+  },
+  {
+   "item": "Viech-Pappaufsteller",
+   "aura": "+100",
+   "line": "hub_gift_viech"
+  },
+  {
+   "item": "Kevins Thermoskanne (Kap. 1)",
+   "aura": "−200",
+   "line": "hub_gift_thermos"
+  },
+  {
+   "item": "Rauchmelder",
+   "aura": "+10",
+   "line": "hub_gift_rauchmelder"
+  },
+  {
+   "item": "Fernbedienung",
+   "aura": "+30",
+   "line": "hub_gift_fernbedienung"
+  },
+  {
+   "item": "Klopapier",
+   "aura": "+40",
+   "line": "hub_gift_klopapier"
+  },
+  {
+   "item": "Der Andere (per Klatsche in Mimis Nähe geschubst + E)",
+   "aura": "−500 / +500",
+   "line": "hub_gift_anderer"
+  }
+ ]
+}

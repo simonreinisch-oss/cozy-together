@@ -1,0 +1,325 @@
+{
+ "_doc": "Generiert aus tools/script/viecher_src.py. bild = erwarteter Pfad (ART/Bildgenerator).",
+ "viecher": [
+  {
+   "id": "leberkaesini",
+   "nr": 1,
+   "name": "Leberkäsini Semmelini",
+   "prompt": "a seal whose body is a thick slice of Austrian Leberkäse meatloaf, wearing a crusty bread roll as a helmet, mustard drips, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_leberkaesini_1",
+   "steckbrief": "Wohnt in Semmeln. Wenn man ihn isst, isst er zurück. Schwäche: Senf (wird davon unbesiegbar).",
+   "fundort": "c4: Gang 1, Wurstregal",
+   "bild": "assets/viecher/leberkaesini.png"
+  },
+  {
+   "id": "schnitzelloni",
+   "nr": 2,
+   "name": "Schnitzelloni Bügeleisoni",
+   "prompt": "a shark made of a golden breaded schnitzel, with a steam iron as its dorsal fin, lemon slice eyes, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_schnitzelloni_1",
+   "steckbrief": "Bügelt Gegner flach, bis sie Schnitzel werden. Kreislauf des Lebens.",
+   "fundort": "c4: Tiefkühlregal",
+   "bild": "assets/viecher/schnitzelloni.png"
+  },
+  {
+   "id": "gurkerlino",
+   "nr": 3,
+   "name": "Gurkerlino Kühlschrankino",
+   "prompt": "a pickled cucumber with tiny human legs, carrying an open fridge on its back like a snail shell, cold mist, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_gurkerlino_1",
+   "steckbrief": "Trägt sein Zuhause mit sich. Das Zuhause ist leer. Die Milch auch.",
+   "fundort": "c4: Gang 4000",
+   "bild": "assets/viecher/gurkerlino.png"
+  },
+  {
+   "id": "kaiserschmarrino",
+   "nr": 4,
+   "name": "Kaiserschmarrino Krokodilo",
+   "prompt": "a crocodile made of torn fluffy Kaiserschmarrn pancake pieces, powdered sugar snow, wearing a tiny crown, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_kaiserschmarrino_1",
+   "steckbrief": "Zerreißt sich selbst vor Wut. Danach ist er besser.",
+   "fundort": "c4: Süßwaren",
+   "bild": "assets/viecher/kaiserschmarrino.png"
+  },
+  {
+   "id": "sachertortellini",
+   "nr": 5,
+   "name": "Sachertortellini Toastone",
+   "prompt": "a chocolate cake slice with a toaster for a face, two slices of toast popping out like ears, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_sachertortellini_1",
+   "steckbrief": "Hält sich für den Server. Ist es nicht. Ist er vielleicht doch.",
+   "fundort": "c4: Gang 9",
+   "bild": "assets/viecher/sachertortellini.png"
+  },
+  {
+   "id": "knoedelino",
+   "nr": 6,
+   "name": "Knödelino Rollatoro",
+   "prompt": "a giant round bread dumpling with old-man glasses, slowly pushing a walker, tennis balls on the legs, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_knoedelino_1",
+   "steckbrief": "Langsamster Brainrot der Welt. Kommt aber immer an. Meistens zu Silvester.",
+   "fundort": "c4: Gang 10",
+   "bild": "assets/viecher/knoedelino.png"
+  },
+  {
+   "id": "frittatini",
+   "nr": 7,
+   "name": "Frittatini Fahrradino",
+   "prompt": "a pancake strip (Frittaten) noodle creature riding a tiny bicycle, soup bowl as helmet, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_frittatini_1",
+   "steckbrief": "Fährt in der Suppe. Gegen die Strömung. Ohne Licht.",
+   "fundort": "c4: Suppenregal",
+   "bild": "assets/viecher/frittatini.png"
+  },
+  {
+   "id": "mozartkugelino",
+   "nr": 8,
+   "name": "Mozartkugelino Pinguino",
+   "prompt": "a penguin whose body is a round chocolate praline wrapped in shiny foil, holding a violin, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_mozartkugelino_1",
+   "steckbrief": "Spielt Geige, aber nur ein Lied. Es ist das Lofi aus Kapitel 1.",
+   "fundort": "c4: Kassenbereich",
+   "bild": "assets/viecher/mozartkugelino.png"
+  },
+  {
+   "id": "wuerstelone",
+   "nr": 9,
+   "name": "Würstelone Stöckelschuhini",
+   "prompt": "a pair of Viennese sausages standing on red high heels, with eyelashes and a handbag, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_wuerstelone_1",
+   "steckbrief": "Geht nur auf Laufstegen. Der Laufsteg ist ein Würstelstand.",
+   "fundort": "c4: Grillregal",
+   "bild": "assets/viecher/wuerstelone.png"
+  },
+  {
+   "id": "kracherlino",
+   "nr": 10,
+   "name": "Kracherlino Kamelini",
+   "prompt": "a camel made of a glass bottle of fizzy yellow soda, bubbles instead of humps, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_kracherlino_1",
+   "steckbrief": "Hat zwei Höcker voller Kohlensäure. Rülpst Paragrafen.",
+   "fundort": "c4: Getränke",
+   "bild": "assets/viecher/kracherlino.png"
+  },
+  {
+   "id": "topfengolatschini",
+   "nr": 11,
+   "name": "Topfengolatschini Tauberini",
+   "prompt": "a pigeon with a quark-filled pastry as its body, wearing a tiny necktie and reading glasses, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_topfengolatschini_1",
+   "steckbrief": "Gerhards Cousin. Darf nicht drüber reden. Gurrt auf Italienisch.",
+   "fundort": "c5: Wartebereich, Stuhl 4817",
+   "bild": "assets/viecher/topfengolatschini.png"
+  },
+  {
+   "id": "germknoedelino",
+   "nr": 12,
+   "name": "Germknödelino Gummistiefelini",
+   "prompt": "a steamed yeast dumpling with poppy seeds, standing in yellow rubber boots in a puddle of vanilla sauce, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_germknoedelino_1",
+   "steckbrief": "Springt in jede Pfütze. Die Pfützen sind aus Vanillesauce. Er kann nicht anders.",
+   "fundort": "c5: Amtsflur",
+   "bild": "assets/viecher/germknoedelino.png"
+  },
+  {
+   "id": "erdaepfelini",
+   "nr": 13,
+   "name": "Erdäpfelini Rasenmäherini",
+   "prompt": "a potato with a lawnmower engine on top, grass flying everywhere, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_erdaepfelini_1",
+   "steckbrief": "Mäht Rasen. Und Teppiche. Und Naturwaldverdachtsflächen.",
+   "fundort": "Hub: Schlafzimmer, unter dem Bett",
+   "bild": "assets/viecher/erdaepfelini.png"
+  },
+  {
+   "id": "palatschinkini",
+   "nr": 14,
+   "name": "Palatschinkini Ventilatorini",
+   "prompt": "a rolled crepe with apricot jam, spinning a desk fan as propeller hat, flying, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_palatschinkini_1",
+   "steckbrief": "Fliegt nur, wenn der Ventilator an ist. Fliegt dann aber direkt ins Gesicht.",
+   "fundort": "Hub: Wohnzimmer, auf dem Ventilator",
+   "bild": "assets/viecher/palatschinkini.png"
+  },
+  {
+   "id": "grammelini",
+   "nr": 15,
+   "name": "Grammelschmalzini Elefantini",
+   "prompt": "a tiny elephant made of shiny lard with crispy crackling bits, trunk holding bread, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_grammelini_1",
+   "steckbrief": "Riecht man drei Kapitel lang. Liebt dich. Du ihn nicht.",
+   "fundort": "c6: Würfel-Obby, Abschnitt 2",
+   "bild": "assets/viecher/grammelini.png"
+  },
+  {
+   "id": "liptauerino",
+   "nr": 16,
+   "name": "Liptauerino Laptopino",
+   "prompt": "an open laptop whose keyboard is orange paprika cheese spread, typing by itself, with a face on screen, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_liptauerino_1",
+   "steckbrief": "Schreibt Mails an Gerhard. Im Schlaf. Mit Paprika.",
+   "fundort": "Hub: PC-Ecke",
+   "bild": "assets/viecher/liptauerino.png"
+  },
+  {
+   "id": "kipferlini",
+   "nr": 17,
+   "name": "Kipferlini Kängurini",
+   "prompt": "a kangaroo shaped like a crescent croissant, with a pouch full of coffee beans, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_kipferlini_1",
+   "steckbrief": "Springt nur im Halbmond. Der Rest ist Bäckerei.",
+   "fundort": "c4: Brotregal",
+   "bild": "assets/viecher/kipferlini.png"
+  },
+  {
+   "id": "strudelone",
+   "nr": 18,
+   "name": "Strudelone Staubsaugerone",
+   "prompt": "an apple strudel shaped like a long snake with a vacuum cleaner nozzle as its mouth, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_strudelone_1",
+   "steckbrief": "Saugt alles ein. Auch Dreck. Der Dreck aus Kapitel 2 hat Angst vor ihm.",
+   "fundort": "Hub: Putzschrank",
+   "bild": "assets/viecher/strudelone.png"
+  },
+  {
+   "id": "frankfurterini",
+   "nr": 19,
+   "name": "Frankfurterini Faultierini",
+   "prompt": "a sloth with sausage arms, hanging from a TV remote control, half asleep, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_frankfurterini_1",
+   "steckbrief": "Zappt seit 2019 durch denselben Sender. Hat noch nichts verpasst.",
+   "fundort": "Hub: Sofa-Ritze",
+   "bild": "assets/viecher/frankfurterini.png"
+  },
+  {
+   "id": "kaspressini",
+   "nr": 20,
+   "name": "Kaspressknödelini Kaktusini",
+   "prompt": "a pressed cheese dumpling with cactus spikes, sitting in a soup pot like a flower pot, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_kaspressini_1",
+   "steckbrief": "Nicht umarmen. Wird trotzdem umarmt. Beschwert sich bei Gerhard.",
+   "fundort": "Hub: neben dem Kaktus",
+   "bild": "assets/viecher/kaspressini.png"
+  },
+  {
+   "id": "speckini",
+   "nr": 21,
+   "name": "Speckini Schneckini",
+   "prompt": "a snail whose shell is a rolled slice of bacon, leaving a trail of grease, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_speckini_1",
+   "steckbrief": "Langsam, salzig, unaufhaltsam. Gewinnt jedes Rennen gegen Kevin. Kevin stirbt vorher.",
+   "fundort": "c4: Gang 47 (nach dem Horror, sonst nicht)",
+   "bild": "assets/viecher/speckini.png"
+  },
+  {
+   "id": "linzerino",
+   "nr": 22,
+   "name": "Linzertortino Lamaini",
+   "prompt": "a llama made of jam tart with lattice crust, spitting raspberry jam, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_linzerino_1",
+   "steckbrief": "Spuckt Marmelade. Mimi hasst ihn, weil es keine Steuererklärung ist.",
+   "fundort": "c3: Esszimmer, Anrichte",
+   "bild": "assets/viecher/linzerino.png"
+  },
+  {
+   "id": "punschini",
+   "nr": 23,
+   "name": "Punschkrapferl Flamingini",
+   "prompt": "a flamingo whose body is a pink-glazed rum cake cube, standing on one leg, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_punschini_1",
+   "steckbrief": "Steht auf einem Bein, weil das andere gegessen wurde. Ist okay damit.",
+   "fundort": "c3: Esszimmer, Kronleuchter",
+   "bild": "assets/viecher/punschini.png"
+  },
+  {
+   "id": "krainerini",
+   "nr": 24,
+   "name": "Käsekrainerini Krakini",
+   "prompt": "an octopus whose eight tentacles are cheese-filled sausages oozing melted cheese, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_krainerini_1",
+   "steckbrief": "Acht Arme, acht Würste, null Vegetarier. Umarmt nur mit Senf.",
+   "fundort": "c8: Kevin-Himmel, hinter dem Gerichtspult",
+   "bild": "assets/viecher/krainerini.png"
+  },
+  {
+   "id": "saxofonino",
+   "nr": 25,
+   "name": "Semmelknödelino Saxofonino",
+   "prompt": "a bread dumpling playing a golden saxophone in a smoky jazz bar, sunglasses, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_saxofonino_1",
+   "steckbrief": "Spielt bei jeder Bonus-Szene das Saxophon. Er ist der Grund.",
+   "fundort": "c5: Sauna-Tür",
+   "bild": "assets/viecher/saxofonino.png"
+  },
+  {
+   "id": "eisbaerini",
+   "nr": 26,
+   "name": "Eiaufstrichini Eisbärini",
+   "prompt": "a polar bear made entirely of egg salad spread on rye bread, melting slightly, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_eisbaerini_1",
+   "steckbrief": "Schmilzt bei Raumtemperatur. Wohnt deshalb im Kühlschrank. Mit Brigitte.",
+   "fundort": "c4: Kühlregal (Rückseite Kühlschrank)",
+   "bild": "assets/viecher/eisbaerini.png"
+  },
+  {
+   "id": "schwammerlini",
+   "nr": 27,
+   "name": "Schwammerlsuppini Schildkrötini",
+   "prompt": "a turtle whose shell is a bowl of mushroom soup, mushrooms growing on its head, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_schwammerlini_1",
+   "steckbrief": "Ist eine Suppe. Ist eine Schildkröte. Ist beides beleidigt.",
+   "fundort": "c6: Badezimmer, Badewanne",
+   "bild": "assets/viecher/schwammerlini.png"
+  },
+  {
+   "id": "marillini",
+   "nr": 28,
+   "name": "Marillenknödelini Mikrowellini",
+   "prompt": "an apricot dumpling with breadcrumbs, sitting inside a microwave like on a stage, spotlight, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_marillini_1",
+   "steckbrief": "Dreht sich seit drei Kapiteln. Die Mikrowelle nennt ihn ihren Co-Moderator.",
+   "fundort": "Hub: Mikrowelle (ab c3)",
+   "bild": "assets/viecher/marillini.png"
+  },
+  {
+   "id": "zwetschkini",
+   "nr": 29,
+   "name": "Zwetschkenröstini Zebrini",
+   "prompt": "a zebra with stripes made of plum compote, standing in a jam jar, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_zwetschkini_1",
+   "steckbrief": "Gestreift aus Kompott. Klebt an allem. Auch an dir. Für immer.",
+   "fundort": "c6: Würfel-Obby, Schrank-Plattform",
+   "bild": "assets/viecher/zwetschkini.png"
+  },
+  {
+   "id": "brettljausini",
+   "nr": 30,
+   "name": "Brettljausini Bürostuhlini",
+   "prompt": "an office chair made of a wooden board with cold cuts, cheese and pickles, rolling, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_brettljausini_1",
+   "steckbrief": "Rollt durchs Amt und verteilt Wurst. Gerhard hat ihn eingestellt. Unbefristet.",
+   "fundort": "c5: Zimmer 1, unter dem Schreibtisch",
+   "bild": "assets/viecher/brettljausini.png"
+  },
+  {
+   "id": "gulaschini",
+   "nr": 31,
+   "name": "Gulaschini Giraffini Gießkannini",
+   "prompt": "a giraffe made of beef goulash with a watering can for a head, pouring paprika sauce, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_gulaschini_1",
+   "steckbrief": "Gießt das Basilikum mit Gulasch. Das Basilikum hat gekündigt.",
+   "fundort": "Hub: Wohnzimmer, neben dem Basilikum",
+   "bild": "assets/viecher/gulaschini.png"
+  },
+  {
+   "id": "melangini",
+   "nr": 32,
+   "name": "Melangini Möwini",
+   "prompt": "a seagull made of a coffee cup with milk foam, beak dipped in coffee, sitting on a café saucer, surreal AI-generated 3D render, glossy plastic skin, hyperdetailed, dramatic rim lighting, oversaturated colors, cursed brainrot meme aesthetic, centered full-body, plain gradient background, slightly uncanny",
+   "ansager": "vi_melangini_1",
+   "steckbrief": "Klaut Pommes und Würde. Trinkt Melange. Die Milch ist leer.",
+   "fundort": "c9: Dach, auf der Antenne",
+   "bild": "assets/viecher/melangini.png"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>SCHATZI.EXE – Audio-Demo</title>
+<link rel="icon" href="data:,">
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; background: #1d1824; color: #eee; margin: 0; padding: 16px 24px 60px; }
+  h1 { font-size: 20px; margin: 0 0 6px; } h2 { font-size: 15px; margin: 22px 0 6px; color: #ffb3d1; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { background: #3a2f48; color: #fff; border: 1px solid #5c4a72; border-radius: 6px; padding: 5px 9px; cursor: pointer; font: inherit; }
+  button:hover { background: #54436a; } button.on { background: #c2417a; border-color: #ff7fb0; }
+  #start { font-size: 18px; padding: 12px 20px; background: #c2417a; }
+  .ctl { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; margin: 8px 0; }
+  label { display: flex; gap: 6px; align-items: center; }
+  #lip { width: 220px; height: 14px; background: #333; border-radius: 7px; overflow: hidden; display: inline-block; vertical-align: middle; }
+  #lipbar { height: 100%; width: 0; background: #ff7fb0; }
+  small { color: #aaa; } .cat { color: #9fd; font-weight: 600; margin-right: 4px; }
+  #voices button { max-width: 340px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+  #log { color: #9a9; font-family: monospace; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>SCHATZI.EXE – Audio-Demo</h1>
+<small>Alle SFX und Musikstücke anklicken. Engine: <code>src/audio/index.js</code> · Klänge erzeugt mit <code>node src/audio/gen/sfx.js</code> / <code>music.js</code></small>
+<div class="ctl"><button id="start">▶ Audio starten (Klick)</button>
+  <label>Master <input type="range" id="v_master" min="0" max="1" step="0.01" value="1"></label>
+  <label>Musik <input type="range" id="v_music" min="0" max="1" step="0.01" value="0.6"></label>
+  <label>SFX <input type="range" id="v_sfx" min="0" max="1" step="0.01" value="0.9"></label>
+  <label>Stimme <input type="range" id="v_voice" min="0" max="1" step="0.01" value="1"></label>
+</div>
+<div class="ctl">
+  <label>Brainrot <input type="range" id="brainrot" min="0" max="100" value="0"> <span id="brv">0</span></label>
+  <label><input type="checkbox" id="duck"> Musik ducken</label>
+  <label>Position x <input type="range" id="posx" min="-10" max="10" step="0.5" value="0"> <span id="pxv">aus</span></label>
+  <span>Lippen: <span id="lip"><span id="lipbar"></span></span></span>
+</div>
+<div id="log"></div>
+<h2>Musik</h2><div class="row" id="music"></div>
+<h2>SFX</h2><div id="sfx"></div>
+<h2>Stimmen (content/voice/manifest.json)</h2>
+<div class="ctl"><label>Filter <input id="vfilter" placeholder="z. B. flauschi"></label><button id="stopv">Stimme stopp</button></div>
+<div class="row" id="voices"></div>
+<script type="module">
+import { audio } from './index.js';
+const $ = (id) => document.getElementById(id);
+const log = (m) => { $('log').textContent = m; };
+let posOn = false;
+$('start').onclick = () => { audio.init(); $('start').textContent = '✔ Audio läuft'; log('AudioContext: ' + audio.ctx?.state); };
+for (const k of ['master', 'music', 'sfx', 'voice']) $('v_' + k).oninput = (e) => audio.setVolumes({ [k]: +e.target.value });
+$('brainrot').oninput = (e) => { audio.setBrainrot(+e.target.value); $('brv').textContent = e.target.value; };
+$('duck').onchange = (e) => audio.duck(e.target.checked);
+$('posx').oninput = (e) => { posOn = true; $('pxv').textContent = e.target.value + ' m'; };
+audio.onVoiceAmplitude((a) => { $('lipbar').style.width = Math.round(a * 100) + '%'; });
+const loops = new Map();
+await audio.ready;
+const cat = audio.catalog;
+// Musik
+const mb = [];
+for (const name of ['none', ...audio.list().music]) {
+  const b = document.createElement('button');
+  b.textContent = name; b.title = cat.music[name]?.desc || 'Musik aus';
+  b.onclick = () => { audio.init(); audio.music(name, { fade: 0.8 }); mb.forEach((x) => x.classList.toggle('on', x === b && name !== 'none')); log(`music("${name}") ${cat.music[name]?.dur ?? ''}s – ${cat.music[name]?.desc ?? ''}`); };
+  mb.push(b); $('music').append(b);
+}
+// SFX nach Kategorie
+const byCat = {};
+for (const [n, m] of Object.entries(cat.sfx)) (byCat[m.cat] ??= []).push(n);
+for (const [c, names] of Object.entries(byCat)) {
+  const row = document.createElement('div'); row.className = 'row'; row.style.margin = '4px 0';
+  const l = document.createElement('span'); l.className = 'cat'; l.textContent = c; row.append(l);
+  for (const n of names.sort()) {
+    const b = document.createElement('button');
+    b.textContent = n + (cat.sfx[n].loop ? ' ⟳' : '');
+    b.onclick = () => {
+      audio.init();
+      const pos = posOn ? { x: +$('posx').value, y: 0, z: -2 } : undefined;
+      if (cat.sfx[n].loop) {
+        if (loops.has(n)) { loops.get(n).stop(0.3); loops.delete(n); b.classList.remove('on'); return; }
+        loops.set(n, audio.sfx(n, { pos })); b.classList.add('on');
+      } else audio.sfx(n, { pos });
+      log(`sfx("${n}") ${cat.sfx[n].dur}s`);
+    };
+    row.append(b);
+  }
+  $('sfx').append(row);
+}
+// Stimmen
+const man = await audio.voiceManifest();
+let lines = {};
+try { lines = await (await fetch('../../content/script/lines.json')).json(); } catch {}
+function renderVoices() {
+  const f = $('vfilter').value.trim().toLowerCase();
+  $('voices').innerHTML = '';
+  for (const [id, m] of Object.entries(man)) {
+    const txt = lines[id]?.text || '';
+    if (f && !(id + ' ' + txt).toLowerCase().includes(f)) continue;
+    const b = document.createElement('button');
+    b.textContent = `${id}: ${txt}`; b.title = `${txt}\n${m.dur}s · ${m.voice}`;
+    b.onclick = async () => { audio.init(); log(`voice ${id} (${m.dur}s) …`); const r = await audio.voice(m.file, { pos: posOn ? { x: +$('posx').value, y: 0, z: -2 } : undefined }); log(`voice ${id} fertig: ${JSON.stringify(r)}`); };
+    $('voices').append(b);
+  }
+}
+$('vfilter').oninput = renderVoices; $('stopv').onclick = () => audio.stopVoice();
+renderVoices();
+window.__demoReady = true;
+</script>
+</body>
+</html>

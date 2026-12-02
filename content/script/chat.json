@@ -1,0 +1,2407 @@
+{
+ "_doc": "Generiert aus tools/script/chat_src.py. Pools nach Auslöser; c1..c9 = kapitelbezogene Zusatznachrichten; idle_* je Brainrot-Stufe. Votes: {p1}/{p2} durch Spielernamen ersetzen.",
+ "regulars": {
+  "mama_von_kevin": "Kevins Mutter. Tippt in Großbuchstaben, wenn Kevin stirbt, sonst klein und ohne Satzzeichen. Erkennt jeden Kevin. Strickt. Fragt nach Essen.",
+  "Gerhard_offiziell": "Gerhard selbst. Amtsdeutsch, korrekte Satzzeichen, meldet alles, vermerkt alles. Nie ein Emoji außer 👋 einmal.",
+  "xX_Leberkaes_Xx": "Der Hauptschreier. 17, Wien. Schreibt WAS, NEIN, 💀😭, bro, digga. Erste Reaktion auf alles.",
+  "mimi_fan_2009": "Verteidigt Mimi immer. Simpt. 'sie ist peak', '5 sterne trotzdem'.",
+  "DerEchteKevin": "Behauptet, der echte Kevin zu sein. Trocken, Analyst, aktueller Slang (clanker, chopped, mogged, -maxxing).",
+  "steuerberater_horst": "Steuerberater, Mitte 50. Kommentiert alles steuerlich. Völlig ernst.",
+  "brigitte_billig": "Die Kassiererin. Fragt nach Treuepunkten. Ab Kap. 4.",
+  "zag_haxn_04": "Österreichischer Lurker, Dialekt, 'oida', 'heast', 'zag haxn'.",
+  "sixseven_enjoyer": "Schreibt nur 67 oder Varianten. Ab Brainrot 35.",
+  "bernd_synchron": "Bernd, Mimis Ersatzstimme. Taucht erst ab Kap. 6 auf. Gelangweilt."
+ },
+ "pools": {
+  "idle_cozy": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ok das game sieht eigentlich schön aus"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi ist so süß ich kann nicht"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "hallo ist das ein kochspiel"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Ich schaue nur zu."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Gemütlichkeit ist nicht absetzbar."
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "lowkey cozy"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida wie gmiatlich"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "wo ist der kevin"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie hat pfannkuchen gemacht 🥺"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "warum hat nur einer hausschuhe"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "ich trau dem frieden nicht"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Taube am Fenster ist ordnungsgemäß."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "schaut ihr auch auf eure haltung"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ein Stuhl. Interessant."
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich will auch so einen morgen"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i sog nix i schau nur"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "chat ist das ein horrorgame"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der schatten hat falsch gewunken oder bin ich crazy"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "die musik ist so chill"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "vibe ist eigentlich gute käse"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "der bub soll sich was warmes anziehen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ok wann passiert was"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ruhiges Kapitel. Ich mache Belege."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "gemütlich wia im kaffeehaus"
+   }
+  ],
+  "idle_sus": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "bro irgendwas stimmt hier nicht"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der hamster ist ein psyop"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi hat das nicht so gemeint"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "wann kommt der kevin wieder"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Lautstärke ist grenzwertig."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich habe Bedenken."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "heast des is ja ned normal"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "warum lacht hier niemand über irgendwas"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das game hat ragebait im blut"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie ist eh lieb nur bisschen viel"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich hab kevin einen schal gestrickt wo schick ich den hin"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "wer hat den stuhl verschoben"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Zweite Person in Top 3 festgestellt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Zwei Personen, ein Stuhl. Das ist Überbelegung."
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "ich hab ein schlechtes gefühl bei der lade"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "ois leiwand bis jetzt"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "mimi blinzelt komisch"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ICH WILL AUCH SCHATZI SEIN"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der schatten hat falsch gewunken ich schwöre"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "irgendwas mit dem fenster"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "warum gibt es nur eine tasse 🥺"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "der pfannkuchen hat was gesagt oder"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Die Hausordnung hat 9000 Paragrafen. Das ist wenig."
+   }
+  ],
+  "idle_cooked": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS PASSIERT HIER"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "we are so cooked"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie ist trotzdem peak"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kevin geh nach hause"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Vermerkt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Das wird teuer."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida i hob ka wort mehr"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "digga nein"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "dieses game ist chopped und ich liebe es"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "bro was zur hölle"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi pls bleib so"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "warum stirbt immer der kevin"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Der Chat wird zu Protokoll genommen."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich lege Einspruch ein. Gegen alles."
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "devs waren nicht okay beim coden"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "zag haxn bitte"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich kann nicht mehr 😭😭"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "das ist so bodenlos"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "crashout incoming"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab grad meinen tee verschüttet"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "devs bitte geht zum arzt"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich verteidige sie bis zum ende"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i wü nimma owa i schau weiter"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "wer hat da so viele schlösser"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der chat ist schlauer als das game"
+   }
+  ],
+  "idle_brainrot": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAAAAS"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "NEIN NEIN NEIN"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "6 7"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "SIX SEVEN"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bro das game ist ein fiebertraum"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich würde für mimi sterben (wie kevin)"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "KEVIN"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich hab den überblick verloren welcher kevin"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Lage ist unter Kontrolle."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Lage war nie unter Kontrolle."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich brauche einen Anwalt. Für mich."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i bin so deppat dass i des schau"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "was zur fick ist das"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "peak fiction"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das ist ragebait aber ich bin gern bait"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie ist delulu aber MEIN delulu"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "💀💀💀💀💀"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "six… seven…"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "ich bin eigentlich nur wegen der kantine hier"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab mein ganzes leben falsch gelebt"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "heast des is ka spü des is a krankheit"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab vergessen dass das ein dating game sein soll"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das ist kein game das ist ein symptom"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich hab für 11 kevins gekocht"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Gurr. Weiter so."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "heast spü weiter"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich bin auch ein bisschen kevin"
+   }
+  ],
+  "idle_endstadium": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "AAAAAAAAAAAAAA"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "BRUDER"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "676767676767"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "wir sind alle kevin"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ICH LIEBE SIE ICH HASSE SIE ICH LIEBE SIE"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich koch jetzt für alle kevins"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Gurr."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Gurr. Gurr."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich steige aus. Ich steige wieder ein."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida oida oida oida"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "was. was. was. was."
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das game hat mich gemogged"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "kann ich heimgehen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab vergessen wie man blinzelt"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "5 sterne 5 sterne 5 sterne"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "7?"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "unc moment"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SCHEISSE WAS"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i ruf jetzt mei mama o"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich bin deine mama"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich sehe farben"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das ist peak und gleichzeitig der tiefpunkt der menschheit"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi ich bin hier für dich"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "alle meine kevins sind hier"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich habe aufgegeben. Steuerlich."
+   }
+  ],
+  "kevin_tot": [
+   {
+    "user": "mama_von_kevin",
+    "text": "KEVIN"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "KEVIN NEIN"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "das war mein sohn"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "schon wieder??"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich hab ihm extra eine jause mitgegeben"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "WER MACHT SOWAS"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kevin du warst immer so ein lieber bub"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich ruf die polizei. welche nummer hat die polizei im spiel"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "RIP KEVIN 💀"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "kevin speedrunt sterben"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "ich bin der echte kevin und ich lebe noch (glaub ich)"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "kevin any% world record"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi hat nichts damit zu tun"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Abmeldung erfolgt automatisch."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Wohnung ist wieder frei. Teilweise."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Erbschaftssteuer fällig."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Kevin hinterlässt Verbindlichkeiten."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida da kevin scho wieder"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "press F"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "F"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "F"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67 kevins"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "kevin hat sich selbst ragebaitet"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "der hatte noch so viel vor"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "er wollte nächstes jahr den führerschein machen"
+   }
+  ],
+  "aura_plus": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "AURA 🔥"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "+1000 bro"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "aura farming arc"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "so tuff"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67 aura"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Aura wird versteuert."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Bitte Beleg aufheben."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "leiwand"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "clock it"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DAYUMMM"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi wird so stolz sein"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der hat gerade jeden gemogged"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "peak"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "bravo, hast du auch gegessen"
+   }
+  ],
+  "aura_minus": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "minus aura 💀"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "bro hat aura-schulden"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "negative aura ist auch aura"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "egal mimi liebt dich trotzdem (nein)"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Abbuchung erfolgreich."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Verlustvortrag möglich."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida du bist im minus"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "EMOTIONAL DAMAGE"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "chopped"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "aura bankrott"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "-67"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bodenlos"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der hat nicht mal mehr aura für ein comeback"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "das ist nicht schlimm schatz du hast andere qualitäten"
+   }
+  ],
+  "minigame_sieg": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "GG"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "EZ"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "skill issue (beim anderen)"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi hat gelächelt hab ich gesehen"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Ergebnis anerkannt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Preisgeld ist zu versteuern."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "guat gmocht"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "LETS GOOO"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "das war peak gameplay"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "6-7 sieg"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der andere wurde komplett ausgelöscht 💀"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "super! jetzt was essen"
+   }
+  ],
+  "minigame_niederlage": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "L"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "riesen L"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "skill issue"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "unc reflexe"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "egal du bist trotzdem süß"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Niederlage vermerkt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Verluste sind nicht absetzbar."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida wos woar des"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "bro hat mit den füßen gespielt"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "controller war wohl nicht angesteckt"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SCHERE?? sag schere"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "du hast es versucht das zählt"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab schon bessere gameplays von einem toaster gesehen"
+   }
+  ],
+  "minigame_quiz": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "LILA??"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "keine frage ist beantwortbar das ist der punkt"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich kenne die Antwort. Ich sage sie nicht."
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich weiß alles über mimi (lila)"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Antworten liegen der Behörde vor."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "das quiz ist ragebait"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i sog D. Immer D."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "der kevin hätte das gewusst"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "warum gibt die richtige antwort minus"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "mimi würfelt die punkte live ich schwöre"
+   }
+  ],
+  "schatzi_wechsel": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "NEUER SCHATZI 😭"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich wäre ein besserer schatzi"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der alte schatzi wurde gerade komplett gemogged"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Neuanmeldung Schatzi erfolgt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ummeldung kostet Gebühr."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida da oide is wieda da andere"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "vom schatzi zum schrott in 2 sekunden"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "beziehungsstatus: es ist kompliziert (ein slot)"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "vertragt euch"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der andere hat gerade so hart gecrashoutet"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "MIMI ENTSCHEID DICH"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "6 schatzi 7 anderer"
+   }
+  ],
+  "horror": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "…"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "chat ich hab angst"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "nein nein nein"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi?"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "macht das licht an"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i schau jetzt weg"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab nichts gesehen und das ist schlimmer"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "die musik ist weg warum ist die musik weg"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Ruhestörung vermerkt."
+   }
+  ],
+  "horror_danach": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS WAR DAS"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "wir reden nicht drüber ok"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "dieses game hat mehr phasen als meine ex"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie hat das nicht so gemeint (sie hat das so gemeint)"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida i hob mi angschissn"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich schlaf heute bei licht"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich habe kurz nicht an Steuern gedacht. Das war furchtbar."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Es war ordnungsgemäß gruselig."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "und jetzt ist sie wieder normal?? ???"
+   }
+  ],
+  "klatsche": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WATSCHN 💀"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "HAHAHA"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "domestic violence aber cartoon"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "nicht vor mimi!!"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Tätlichkeit vermerkt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Schmerzensgeld ist steuerfrei."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "gib eam no ane"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "a gsunde watschn"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der hat gerade so hart gecrashoutet"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "freundschaft beendet"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "nicht hauen kinder"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "NOCHMAL"
+   }
+  ],
+  "flauschi": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS HAT DER HAMSTER GESAGT"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich hab grad so gelacht dass ich gehustet hab"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "DES IS MEI SPRACHE OIDA"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "herr flauschi for bundespräsident"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der hamster hat mehr aura als das ganze game"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "er ist so süß und so ein arschloch"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Äußerungen des Untermieters sind nicht Teil des Mietverhältnisses."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Der Hamster hat recht."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "so redet man nicht"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "PIEP 😭😭😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "50 gramm pure hass"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich will von dem hamster beleidigt werden"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i hob 'oaschgeign' nimma ghört seit mei opa gstorben is"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der hamster ist auf crashout seit geburt"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "flauschi hat mich gerade mental gemogged"
+   }
+  ],
+  "gerhard": [
+   {
+    "user": "Gerhard_offiziell",
+    "text": "👋"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Das bin ich."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DIE TAUBE IST IM CHAT"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Kollege."
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "vermieter arc"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "gerhard lass mimi in ruhe"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "a taubn mit krawattn oida"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "gerhard hast du meinen kevin gesehen"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Kevin ist ein Zustand."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "gurr 💀"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bürokratie ist der wahre endboss"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Gerhard, ich habe Fragen zu deiner Bilanz."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Später, Horst."
+   }
+  ],
+  "mimi_creepy": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "mimi bitte"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "red flag ❗❗"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie ist nur verliebt"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ok das war bisschen viel"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "das mädchen braucht schlaf"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "de is ja komplett deppat"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ICH GEH NIE MEHR IN EINEN FLUR"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "retention maxxing"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Kundenbindung um jeden Preis."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Fürsorgliche Mieterin."
+   }
+  ],
+  "verpetzen": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "PETZE 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "snitch arc"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi weiß alles eh schon"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "vapetzn is des letzte oida"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Hinweise aus der Bevölkerung sind willkommen."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der hat ihn so hart verraten"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Kronzeugenregelung."
+   }
+  ],
+  "wurf": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "HEADSHOT"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "warum wirft er sachen auf mimi 😭"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "NICHT AUF MIMI"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "physik engine im crashout"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Bewurf vermerkt."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "zielwossa"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der wurfarm ist tuff"
+   }
+  ],
+  "sigma": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "AURAAAA"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIGMA 🗿"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "kühlschrankmaxxing"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich hab gänsehaut warum"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67 sigma"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "er hat das licht angemacht wie ein könig"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Aura über 1000 ist meldepflichtig."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida wos woar des fürn edit"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich wurde gerade gemogged von einem salzstreuer"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "🗿🗿🗿"
+   }
+  ],
+  "chaos": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS IST JETZT SCHON WIEDER"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "chaos director auf crack"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ist das ein bug oder feature"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Das ist eine Testmaßnahme."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "i wü ham"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "eine GANS??"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "devs haben einfach würfel geworfen"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Unvorhergesehene Ausgaben."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kinder was ist da los"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "digga NEIN"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "6"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "7"
+   }
+  ],
+  "chat_flut": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WAS"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "NEIN"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "MIMI"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "KEVIN"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "OIDA"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Gurr."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Steuern."
+   }
+  ],
+  "c1": [
+   {
+    "user": "mama_von_kevin",
+    "text": "ist das mein kevin??"
+   }
+  ],
+  "c2": [
+   {
+    "user": "mama_von_kevin",
+    "text": "hallo? ist das das mit dem kevin"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Ich schaue nur zu."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "bro was ist das für ein game 💀"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ein TV-STUDIO IST VON DER DECKE GEFALLEN"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "die show heißt schatzi oder schrott und ich bin schrott"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi im glitzerkleid ist peak"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Lila stimmt. Hab nachgerechnet."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "3 zuschauer und i bin ana davon"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der dreck läuft weg 😭😭"
+   }
+  ],
+  "c3": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ARRR-RA ARRR-RA 🏴‍☠️"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "date night!!!"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "katzentisch ist so disrespectful ich lieb es"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kevin warum bist du kellner du hast angst vor tellern"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Risotto: 7 % Mehrwertsteuer."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Rauchmelder Esszimmer ausgelöst."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DIE MIKROWELLE REDET"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "PING"
+   }
+  ],
+  "c4": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "backrooms aber mit rabattaktion"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "liminal space aber es riecht nach leberkäse"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "BRIGITTE NEIN"
+   },
+   {
+    "user": "brigitte_billig",
+    "text": "Sammeln Sie Treuepunkte?"
+   },
+   {
+    "user": "brigitte_billig",
+    "text": "Ich sehe Sie."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Treuepunkte sind geldwerter Vorteil."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kevin zur hälfte ist auch ein kevin"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida a billig-filiale ohne ausgang, des kenn i"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "UNERWARTETER GEGENSTAND 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der andere ist literally ein unerwarteter gegenstand"
+   }
+  ],
+  "c5": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "das ist realistischer als jedes andere game"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Endlich ein Kapitel für mich."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Willkommen im Amt."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "nummer 4817 oida"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bonus-szene ist eine taube im handtuch. ich wurde ragebaitet"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DER ERZÄHLER HAT GECRASHOUTET"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "jonas ist peak"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "RIP erzähler 🥀"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "der arme mann hatte auch eine mama"
+   }
+  ],
+  "c6": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "BERND 😭😭😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bernd hat mehr rizz als mimi"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "danke"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIE HAT KEINE HAARE"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "budget gekürzt: alles"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "LAVA (STELL ES DIR VOR) ist das beste was ich je gelesen hab"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "v0.7 hat mich angeschaut ich schlaf nie wieder"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "kevingpt ist ein clanker aber ein ehrlicher clanker"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Springen als DLC ist umsatzsteuerpflichtig."
+   }
+  ],
+  "c7": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "47 SCHLÖSSER"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "sie hat nur angst allein zu sein 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "retention arc"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIE HAT EINE RÜSTUNG AN"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIE WAR DAS IN KAPITEL 1"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "DU WARST DAS"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DIE TASSE HAT GERAUCHT ICH HAB ES GESAGT"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der keller. nein. nein."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIE HAT UNS ERSCHOSSEN UND UMS RATING GEFRAGT"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "5 sterne trotzdem"
+   }
+  ],
+  "c8": [
+   {
+    "user": "mama_von_kevin",
+    "text": "MEINE BUBEN 😭😭😭"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DAS IST DAS ENDGAME VON KEVINS"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "ich fühl mich so gesehen"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ICH BIN GRAD IM SPIEL UND IM CHAT GLEICHZEITIG"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Pfannkuchen sind als Zeugen nicht zugelassen."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Doch. Seit Paragraf 300."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SIE HAT DURCH DIE WOLKEN GESCHOSSEN"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "da himmel ghört a da taubn, oida"
+   }
+  ],
+  "c9": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DIE TAUBE IST SO GROSS 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "final boss is a pigeon with a tie this is peak"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "gebt ihm auf die mütze"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "MIMI HAT DIE SEITE GEWECHSELT"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "HERR FLAUSCHI DU LEGENDE"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Gerhard, die Bilanz."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Später, Horst."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DER SERVER IST EIN TOASTER"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "ich hab aufgehört zu zählen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "KEVIN-ZÄHLER IST EXPLODIERT 💀"
+   }
+  ],
+  "ende": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich bin emotional und weiß nicht warum"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "bestes ende"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "10/10 würde wieder erschossen werden"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "danke fürs zuschauen kinder"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Die Sitzung ist geschlossen."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich schicke die Rechnung."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "leiwand. oida. leiwand."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "GG"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "peak fiction, keine fragen"
+   }
+  ],
+  "mimi_slang": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "DAS IST NICHT WAS SIGMA HEISST"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "sie benutzt slang von 2024 💀"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "lasst sie sie versucht es"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "rizz ist kein reis mimi"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "unc mimi"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "de redt wia mei tante"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "fanum tax ist nicht die tanzsteuer 😭"
+   }
+  ],
+  "bewertung": [
+   {
+    "user": "mimi_fan_2009",
+    "text": "5 sterne!!!"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "gib ihr 4 trau dich"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der 4-sterne-move ist pure ragebait"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Bewertungen werden archiviert."
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "sei nett zu dem mädchen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ER HAT 4 GEGEBEN 💀💀"
+   }
+  ],
+  "gooner_bait": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "🔞 OH"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ICH HAB ES SCHON WIEDER GEDACHT"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "gooner im shambles 💀"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich bin so dumm dass ich das gedacht hab"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Aus Jugendschutzgründen geschwärzt."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Erotik ist umsatzsteuerpflichtig. Das hier nicht."
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida de bonus-szene is a taubn im handtuch"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "das game hat mich schon wieder ragebaitet"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "kuschel-meter 0% wie mein leben"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ara ara (richtig betont)"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich bin enttäuscht und erleichtert gleichzeitig"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "kinder was schaut ihr da"
+   }
+  ],
+  "jonas": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "JONAS 🐐"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "jonas ist der einzige normale mensch in diesem spiel"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "jonas sei nett zu mimi"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "da jonas is a hackler"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "12 euro die stunde 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "jonas hat mehr aura als der erzähler"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Praktikanten sind sozialversicherungspflichtig."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Der Praktikant ist mir aufgefallen."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "jonas sag nochmal digga"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "schere jonas schere"
+   }
+  ],
+  "roboter": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der roboter liest die klammern vor 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "clanker erzählt mein leben"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "budget-erzähler arc"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "klammer auf oida klammer zu"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "ich vermiss jonas"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "AUSRUFEZEICHEN FRAGEZEICHEN"
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Kosteneffizient."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Der Roboter zahlt keine Steuern. Noch."
+   }
+  ],
+  "bernd": [
+   {
+    "user": "bernd_synchron",
+    "text": "hallo"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "ich bin jetzt mimi"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "ist das hier bezahlt"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "BERND IST IM CHAT"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "bernd für präsident"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "bernd geh raus aus ihr"
+   },
+   {
+    "user": "bernd_synchron",
+    "text": "ich muss um vier weg"
+   }
+  ],
+  "kassiererin": [
+   {
+    "user": "brigitte_billig",
+    "text": "Sammeln Sie Treuepunkte?"
+   },
+   {
+    "user": "brigitte_billig",
+    "text": "Sie da. Ja Sie."
+   },
+   {
+    "user": "brigitte_billig",
+    "text": "Noch 3999 Punkte bis zur Pfanne."
+   },
+   {
+    "user": "brigitte_billig",
+    "text": "Ich wohne jetzt im Kühlschrank."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "BRIGITTE IST IM CHAT"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "sagt einfach ja 😭"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "brigitte ist der gruseligste character und es gibt einen hamster"
+   }
+  ],
+  "kevin_spawn": [
+   {
+    "user": "mama_von_kevin",
+    "text": "KEVIN!!! du lebst!!!"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "warum hast du nicht angerufen"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "hast du gegessen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "oh nein ein neuer kevin"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "countdown läuft"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "wie lange hält der? ich sag 10 sekunden"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "griaß di kevin. und pfiat di."
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Neuer Mieter. Neue Akte."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Kevin ist ein Zustand."
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "bitte nicht sterben bitte nicht sterben"
+   }
+  ],
+  "minigame_live": [
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "SCHNELLER"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "LINKS LINKS LINKS"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "der rammt ihn einfach 💀"
+   },
+   {
+    "user": "mimi_fan_2009",
+    "text": "mimi schaut zu gebt euch mühe"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "oida de reflexe"
+   },
+   {
+    "user": "sixseven_enjoyer",
+    "text": "67 punkte"
+   },
+   {
+    "user": "steuerberater_horst",
+    "text": "Ich rechne mit."
+   },
+   {
+    "user": "Gerhard_offiziell",
+    "text": "Regelverstöße werden gesammelt."
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "der andere hat keine chance"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "sweaty gameplay"
+   },
+   {
+    "user": "mama_von_kevin",
+    "text": "nicht streiten beim spielen"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "WIE HAT ER DAS GESCHAFFT"
+   },
+   {
+    "user": "DerEchteKevin",
+    "text": "clutch oder crashout, nichts dazwischen"
+   },
+   {
+    "user": "zag_haxn_04",
+    "text": "na geh bitte"
+   },
+   {
+    "user": "xX_Leberkaes_Xx",
+    "text": "ich wette meine aura auf den schatzi"
+   }
+  ]
+ },
+ "votes": [
+  {
+   "id": "v_clownskopf",
+   "frage": "Wer kriegt einen Clownskopf?",
+   "optionen": [
+    "{p1}",
+    "{p2}"
+   ],
+   "effekt": "Gewinner der Abstimmung trägt 60 s Clownskopf."
+  },
+  {
+   "id": "v_schatzi",
+   "frage": "Wer soll Schatzi sein?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "Herr Flauschi"
+   ],
+   "effekt": "Gewinner wird Schatzi. Bei Herr Flauschi: 30 s ist Flauschi Schatzi, beide sind 'der Andere'."
+  },
+  {
+   "id": "v_schwerkraft",
+   "frage": "Schwerkraft?",
+   "optionen": [
+    "an",
+    "aus",
+    "seitwärts"
+   ],
+   "effekt": "Entsprechend 10 s."
+  },
+  {
+   "id": "v_kevin",
+   "frage": "Soll Kevin wiederkommen?",
+   "optionen": [
+    "ja",
+    "nein",
+    "er ist schon unterwegs"
+   ],
+   "effekt": "Immer: Kevin spawnt, stirbt nach 2 s (anderer Tod je Option)."
+  },
+  {
+   "id": "v_musik",
+   "frage": "Musik?",
+   "optionen": [
+    "Lofi",
+    "Phonk",
+    "Gerhard liest vor"
+   ],
+   "effekt": "Musik wechselt 30 s."
+  },
+  {
+   "id": "v_mimi_outfit",
+   "frage": "Mimis Outfit?",
+   "optionen": [
+    "Schürze",
+    "Abendkleid",
+    "Ritterrüstung",
+    "Bernd"
+   ],
+   "effekt": "Mimi wechselt das Outfit; 'Bernd' = Bernds Stimme 30 s."
+  },
+  {
+   "id": "v_kopfgroesse",
+   "frage": "Wessen Kopf soll wachsen?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "beide"
+   ],
+   "effekt": "Kopf 3× für 20 s."
+  },
+  {
+   "id": "v_flauschi",
+   "frage": "Soll Herr Flauschi was sagen?",
+   "optionen": [
+    "ja",
+    "JA",
+    "bitte"
+   ],
+   "effekt": "Flauschi-Einzeiler gegen den Spieler mit mehr Aura."
+  },
+  {
+   "id": "v_aura",
+   "frage": "Wer verdient −500 Aura?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "Gerhard"
+   ],
+   "effekt": "Abzug; bei Gerhard: Gerhard_offiziell: 'Einspruch.' und es trifft trotzdem einen Spieler."
+  },
+  {
+   "id": "v_sprache",
+   "frage": "Untertitel-Sprache?",
+   "optionen": [
+    "Deutsch",
+    "Italienisch (fake)",
+    "nur Emojis"
+   ],
+   "effekt": "30 s."
+  },
+  {
+   "id": "v_gans",
+   "frage": "Wie viele Gänse?",
+   "optionen": [
+    "1",
+    "10",
+    "67"
+   ],
+   "effekt": "So viele Gänse laufen durchs Bild."
+  },
+  {
+   "id": "v_mimi_anruf",
+   "frage": "Wen soll Mimi anrufen?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "Kevins Mama"
+   ],
+   "effekt": "Event mimi_ruft_an bzw. Mimi telefoniert hörbar mit Kevins Mama."
+  },
+  {
+   "id": "v_tempo",
+   "frage": "Spielgeschwindigkeit?",
+   "optionen": [
+    "0.5×",
+    "1×",
+    "2×"
+   ],
+   "effekt": "20 s."
+  },
+  {
+   "id": "v_filter",
+   "frage": "Bildfilter?",
+   "optionen": [
+    "schön",
+    "frittiert",
+    "Schwarz-Weiß-Sigma"
+   ],
+   "effekt": "30 s."
+  },
+  {
+   "id": "v_brainrot",
+   "frage": "Brainrot-Meter?",
+   "optionen": [
+    "+10",
+    "+20",
+    "ja"
+   ],
+   "effekt": "Brainrot steigt (nur Anzeige, nicht Story-Wert) 60 s."
+  },
+  {
+   "id": "v_gerhard",
+   "frage": "Gerhard ins Wohnzimmer?",
+   "optionen": [
+    "ja",
+    "nein",
+    "er ist schon da"
+   ],
+   "effekt": "Gerhard-Kontrolle (chaos gerhard_kontrolle)."
+  },
+  {
+   "id": "v_pfannkuchen",
+   "frage": "Was passiert mit dem Pfannkuchen?",
+   "optionen": [
+    "essen",
+    "freilassen",
+    "zum Schatzi machen"
+   ],
+   "effekt": "essen: −100 Aura für beide · freilassen: chaos pfannkuchen_flucht · Schatzi: 20 s Pfannkuchen-Schatzi."
+  },
+  {
+   "id": "v_hut",
+   "frage": "Neuer Hut für wen?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "Mimi"
+   ],
+   "effekt": "Zufallshut."
+  },
+  {
+   "id": "v_klatsche",
+   "frage": "Wer kriegt eine Watschn?",
+   "optionen": [
+    "{p1}",
+    "{p2}",
+    "beide"
+   ],
+   "effekt": "Unsichtbare Klatsche trifft."
+  },
+  {
+   "id": "v_lava",
+   "frage": "Ist der Boden Lava?",
+   "optionen": [
+    "ja",
+    "sehr",
+    "stell es dir vor"
+   ],
+   "effekt": "chaos boden_lava."
+  },
+  {
+   "id": "v_erzaehler",
+   "frage": "Wer soll erzählen?",
+   "optionen": [
+    "Erzähler",
+    "Jonas",
+    "Roboter",
+    "Bernd"
+   ],
+   "effekt": "Nur Flavor-Text-Toast: 'Abstimmung ignoriert. Budget.'"
+  },
+  {
+   "id": "v_bewertung",
+   "frage": "Wie viele Sterne für Mimi?",
+   "optionen": [
+    "5",
+    "5",
+    "5",
+    "4"
+   ],
+   "effekt": "Bei 4: Mimi starrt in die Kamera, chaos mimi_bewertung."
+  },
+  {
+   "id": "v_tuer",
+   "frage": "Wohin führt die Wohnungstür?",
+   "optionen": [
+    "Supermarkt",
+    "Amt",
+    "Kevin-Himmel"
+   ],
+   "effekt": "Beim nächsten Öffnen der Tür 3 s Blick in diesen Ort, dann wieder Wand."
+  },
+  {
+   "id": "v_mimi_laune",
+   "frage": "Mimis Laune?",
+   "optionen": [
+    "süß",
+    "sehr süß",
+    "Keller"
+   ],
+   "effekt": "Keller: Licht flackert, Mimi sagt 'Ich hab nichts gesagt.'"
+  },
+  {
+   "id": "v_67",
+   "frage": "6 oder 7?",
+   "optionen": [
+    "6",
+    "7",
+    "67"
+   ],
+   "effekt": "Egal: Event six_seven."
+  },
+  {
+   "id": "v_viech",
+   "frage": "Welches Viech soll schreien?",
+   "optionen": [
+    "zufällig",
+    "das hässlichste",
+    "alle"
+   ],
+   "effekt": "chaos brainrot_ansage; bei 'alle' 5 nacheinander."
+  },
+  {
+   "id": "v_stille",
+   "frage": "Ruhe im Chat?",
+   "optionen": [
+    "ja",
+    "nein",
+    "WAS"
+   ],
+   "effekt": "Egal: chaos chat_flut."
+  }
+ ]
+}

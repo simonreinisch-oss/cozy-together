@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>SCHATZI.EXE – Chaos-Demo</title>
+<style>
+  body { margin: 0; font: 15px system-ui, sans-serif; background: #140a1e; color: #eee; display: flex; height: 100vh; }
+  aside { width: 300px; padding: 14px; overflow: auto; background: #1d1230; }
+  h1 { font-size: 18px; margin: 0 0 6px; color: #ff7aa8; }
+  a { color: #c9a7ff; display: block; margin: 3px 0; }
+  iframe { flex: 1; border: 0; }
+  code { color: #aef; }
+  small { opacity: .7; }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Chaos-Director · Demo</h1>
+  <p><small>Rechts läuft das Spiel solo in der Platzhalter-Welt. Im Spiel: <code>F9</code> = Debug-Menü (alle Events, Abstimmungen, Werbung, Sigma), <code>Esc</code> gibt die Maus frei.</small></p>
+  <p><small>Konsole: <code>__game.chaos.trigger('gans')</code>, <code>.vote('v_gans')</code>, <code>.ad('ad_milch')</code>, <code>.sigma('sigma_licht')</code>, <code>.stats()</code>, <code>.disable()</code></small></p>
+  <a href="#" data-q="chaos=off&chaosmenu=1">Menü (Director aus)</a>
+  <a href="#" data-q="chaos=fast&chaosstats=1">Director schnell (alle ~15 s)</a>
+  <a href="#" data-q="chaos=all&chaosstats=1">Alle Events nacheinander</a>
+  <a href="#" data-q="chaosstats=1&brainrot=100">Normaler Director bei 100 %</a>
+  <div id="list"></div>
+</aside>
+<iframe id="game"></iframe>
+<script type="module">
+  const base = '/index.html?solo=1&nostory=1&world=dev_room&quality=low&brainrot=70&name=Demo';
+  const frame = document.getElementById('game');
+  const go = (q) => { frame.src = base + '&' + q; };
+  document.querySelectorAll('a[data-q]').forEach((a) => a.onclick = (e) => { e.preventDefault(); go(a.dataset.q); });
+  const j = await fetch('/content/script/chaos.json').then((r) => r.json());
+  document.getElementById('list').innerHTML = '<h1 style="margin-top:14px">Einzeln</h1>' + j.events.map((e) => `<a href="#" data-q="chaos=${e.id}&chaosstats=1">${e.name} <small>(${e.minBrainrot} %)</small></a>`).join('');
+  document.querySelectorAll('#list a').forEach((a) => a.onclick = (e) => { e.preventDefault(); go(a.dataset.q); });
+  go('chaos=off&chaosmenu=1');
+</script>
+</body>
+</html>

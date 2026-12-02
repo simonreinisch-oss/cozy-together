@@ -1,0 +1,146 @@
+{
+ "amt": {
+  "file": "assets/music/amt.ogg",
+  "desc": "Fahrstuhlmusik (Bossa-Muzak) im Amt",
+  "dur": 65.085,
+  "loop": true,
+  "bpm": 118,
+  "beatsPerBar": 4,
+  "bars": 32
+ },
+ "amt_remix": {
+  "file": "assets/music/amt_remix.ogg",
+  "desc": "Fahrstuhl-Bossa mit Phonk-Drums darunter",
+  "dur": 48.814,
+  "loop": true,
+  "bpm": 118,
+  "beatsPerBar": 4,
+  "bars": 24
+ },
+ "boss": {
+  "file": "assets/music/boss.ogg",
+  "desc": "Bosskampf (Gerhard / Selbstbedienungskasse): treibend, Orchester-Hits, Chor",
+  "dur": 64,
+  "loop": true,
+  "bpm": 150,
+  "beatsPerBar": 4,
+  "bars": 40
+ },
+ "chase": {
+  "file": "assets/music/chase.ogg",
+  "desc": "Verfolgung (Kassiererin, Regal-Klau): schnell, treibend",
+  "dur": 62.857,
+  "loop": true,
+  "bpm": 168,
+  "beatsPerBar": 4,
+  "bars": 44
+ },
+ "credits": {
+  "file": "assets/music/credits.ogg",
+  "desc": "Abspann: warm, nostalgisch, Klavier + Streicher + Drums",
+  "dur": 62.609,
+  "loop": true,
+  "bpm": 92,
+  "beatsPerBar": 4,
+  "bars": 24
+ },
+ "himmel": {
+  "file": "assets/music/himmel.ogg",
+  "desc": "Kevin-Himmel: Chor, Harfe, Glocken – ätherisch",
+  "dur": 61.714,
+  "loop": true,
+  "bpm": 70,
+  "beatsPerBar": 4,
+  "bars": 18
+ },
+ "horror": {
+  "file": "assets/music/horror.ogg",
+  "desc": "Horror-Drone: tief, dissonant, Spieluhr-Fetzen",
+  "dur": 64,
+  "loop": true,
+  "bpm": 60,
+  "beatsPerBar": 4,
+  "bars": 16
+ },
+ "jazz_kitsch": {
+  "file": "assets/music/jazz_kitsch.ogg",
+  "desc": "Romantisches Dinner: Klaviertrio-Ballade mit Besen",
+  "dur": 50.526,
+  "loop": true,
+  "bpm": 76,
+  "beatsPerBar": 4,
+  "bars": 16
+ },
+ "lofi": {
+  "file": "assets/music/lofi.ogg",
+  "desc": "Cozy-Start: ehrliches Lofi, Rhodes, Vinyl",
+  "dur": 73.846,
+  "loop": true,
+  "bpm": 78,
+  "beatsPerBar": 4,
+  "bars": 24
+ },
+ "phonk": {
+  "file": "assets/music/phonk.ogg",
+  "desc": "Drift-Phonk mit Cowbell, bass-lastig (Sigma-Edit, Aura-Battle)",
+  "dur": 60,
+  "loop": true,
+  "bpm": 128,
+  "beatsPerBar": 4,
+  "bars": 32
+ },
+ "phonk_stinger": {
+  "file": "assets/music/phonk_stinger.ogg",
+  "desc": "6-Sekunden-Phonk-Stinger (nicht loopend)",
+  "dur": 6,
+  "loop": false,
+  "bpm": 128,
+  "beatsPerBar": 4,
+  "bars": 3.2
+ },
+ "quizshow": {
+  "file": "assets/music/quizshow.ogg",
+  "desc": "Gameshow „Schatzi oder Schrott\": Bläser, Orgel, Disco-Drums",
+  "dur": 45.714,
+  "loop": true,
+  "bpm": 126,
+  "beatsPerBar": 4,
+  "bars": 24
+ },
+ "saxophon_schmalz": {
+  "file": "assets/music/saxophon_schmalz.ogg",
+  "desc": "Schmalziges Saxophon über Rhodes",
+  "dur": 56.471,
+  "loop": true,
+  "bpm": 68,
+  "beatsPerBar": 4,
+  "bars": 16
+ },
+ "spieluhr": {
+  "file": "assets/music/spieluhr.ogg",
+  "desc": "Lofi als Spieluhr-Version (extra süß)",
+  "dur": 49.231,
+  "loop": true,
+  "bpm": 78,
+  "beatsPerBar": 4,
+  "bars": 16
+ },
+ "supermarkt": {
+  "file": "assets/music/supermarkt.ogg",
+  "desc": "Supermarkt-Radio: Dudelfunk, Kaufhaus-Pop",
+  "dur": 64.286,
+  "loop": true,
+  "bpm": 112,
+  "beatsPerBar": 4,
+  "bars": 30
+ },
+ "title": {
+  "file": "assets/music/title.ogg",
+  "desc": "Titelbild „Cozy Together ♡\": Harfe, Glockenspiel, Streicher – kitschig",
+  "dur": 50,
+  "loop": true,
+  "bpm": 96,
+  "beatsPerBar": 4,
+  "bars": 20
+ }
+}

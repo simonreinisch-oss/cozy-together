@@ -1,0 +1,588 @@
+{
+ "achievement": {
+  "file": "assets/sfx/achievement.ogg",
+  "cat": "meme",
+  "dur": 2.532
+ },
+ "airhorn": {
+  "file": "assets/sfx/airhorn.ogg",
+  "cat": "meme",
+  "dur": 2.198
+ },
+ "alarm": {
+  "file": "assets/sfx/alarm.ogg",
+  "cat": "welt",
+  "dur": 2
+ },
+ "applaus_dose": {
+  "file": "assets/sfx/applaus_dose.ogg",
+  "cat": "meme",
+  "dur": 4.5,
+  "src": "cc0"
+ },
+ "applaus_synth": {
+  "file": "assets/sfx/applaus_synth.ogg",
+  "cat": "meme",
+  "dur": 3.601
+ },
+ "aura_minus": {
+  "file": "assets/sfx/aura_minus.ogg",
+  "cat": "meme",
+  "dur": 1.929
+ },
+ "aura_plus": {
+  "file": "assets/sfx/aura_plus.ogg",
+  "cat": "meme",
+  "dur": 2.806
+ },
+ "badumtss": {
+  "file": "assets/sfx/badumtss.ogg",
+  "cat": "meme",
+  "dur": 1.852
+ },
+ "bass_boom": {
+  "file": "assets/sfx/bass_boom.ogg",
+  "cat": "meme",
+  "dur": 2.498
+ },
+ "bass_drop": {
+  "file": "assets/sfx/bass_drop.ogg",
+  "cat": "meme",
+  "dur": 2.4
+ },
+ "blitz_donner": {
+  "file": "assets/sfx/blitz_donner.ogg",
+  "cat": "welt",
+  "dur": 6.236
+ },
+ "bluescreen": {
+  "file": "assets/sfx/bluescreen.ogg",
+  "cat": "meme",
+  "dur": 1.15
+ },
+ "boing": {
+  "file": "assets/sfx/boing.ogg",
+  "cat": "meme",
+  "dur": 0.7
+ },
+ "bonk": {
+  "file": "assets/sfx/bonk.ogg",
+  "cat": "meme",
+  "dur": 0.42
+ },
+ "boom": {
+  "file": "assets/sfx/boom.ogg",
+  "cat": "meme",
+  "dur": 3.2
+ },
+ "brutzeln": {
+  "file": "assets/sfx/brutzeln.ogg",
+  "cat": "welt",
+  "dur": 3.92,
+  "loop": true
+ },
+ "buh": {
+  "file": "assets/sfx/buh.ogg",
+  "cat": "meme",
+  "dur": 2.79
+ },
+ "chat_ping": {
+  "file": "assets/sfx/chat_ping.ogg",
+  "cat": "ui",
+  "dur": 2.044
+ },
+ "coin": {
+  "file": "assets/sfx/coin.ogg",
+  "cat": "ui",
+  "dur": 0.47
+ },
+ "cowbell": {
+  "file": "assets/sfx/cowbell.ogg",
+  "cat": "meme",
+  "dur": 0.5
+ },
+ "dachluke_knall": {
+  "file": "assets/sfx/dachluke_knall.ogg",
+  "cat": "welt",
+  "dur": 1.69
+ },
+ "deckenknarzen": {
+  "file": "assets/sfx/deckenknarzen.ogg",
+  "cat": "horror",
+  "dur": 4.5,
+  "src": "cc0"
+ },
+ "deckenknarzen_synth": {
+  "file": "assets/sfx/deckenknarzen_synth.ogg",
+  "cat": "horror",
+  "dur": 2.969
+ },
+ "dreck_schrei": {
+  "file": "assets/sfx/dreck_schrei.ogg",
+  "cat": "stimme",
+  "dur": 2,
+  "src": "cc0"
+ },
+ "dreck_schrei_synth": {
+  "file": "assets/sfx/dreck_schrei_synth.ogg",
+  "cat": "stimme",
+  "dur": 2.277
+ },
+ "drone_tief": {
+  "file": "assets/sfx/drone_tief.ogg",
+  "cat": "horror",
+  "dur": 5.93,
+  "loop": true
+ },
+ "emoji_pop": {
+  "file": "assets/sfx/emoji_pop.ogg",
+  "cat": "meme",
+  "dur": 0.12
+ },
+ "explosion": {
+  "file": "assets/sfx/explosion.ogg",
+  "cat": "meme",
+  "dur": 3.678
+ },
+ "fahrstuhl_pling": {
+  "file": "assets/sfx/fahrstuhl_pling.ogg",
+  "cat": "welt",
+  "dur": 2.788
+ },
+ "falltuer_klack": {
+  "file": "assets/sfx/falltuer_klack.ogg",
+  "cat": "welt",
+  "dur": 1.407
+ },
+ "falsch_buzzer": {
+  "file": "assets/sfx/falsch_buzzer.ogg",
+  "cat": "meme",
+  "dur": 0.8
+ },
+ "fehler": {
+  "file": "assets/sfx/fehler.ogg",
+  "cat": "meme",
+  "dur": 0.51
+ },
+ "flamm_boom": {
+  "file": "assets/sfx/flamm_boom.ogg",
+  "cat": "meme",
+  "dur": 3.475
+ },
+ "fluestern": {
+  "file": "assets/sfx/fluestern.ogg",
+  "cat": "horror",
+  "dur": 3.07
+ },
+ "furz": {
+  "file": "assets/sfx/furz.ogg",
+  "cat": "meme",
+  "dur": 4.6
+ },
+ "gans": {
+  "file": "assets/sfx/gans.ogg",
+  "cat": "meme",
+  "dur": 0.62
+ },
+ "glas_klirren": {
+  "file": "assets/sfx/glas_klirren.ogg",
+  "cat": "welt",
+  "dur": 1.515
+ },
+ "glitch": {
+  "file": "assets/sfx/glitch.ogg",
+  "cat": "meme",
+  "dur": 1.146
+ },
+ "glocke_kellner": {
+  "file": "assets/sfx/glocke_kellner.ogg",
+  "cat": "welt",
+  "dur": 2.378
+ },
+ "hamster_piep": {
+  "file": "assets/sfx/hamster_piep.ogg",
+  "cat": "welt",
+  "dur": 0.31
+ },
+ "handy_klingelton": {
+  "file": "assets/sfx/handy_klingelton.ogg",
+  "cat": "welt",
+  "dur": 3.267
+ },
+ "herzschlag": {
+  "file": "assets/sfx/herzschlag.ogg",
+  "cat": "horror",
+  "dur": 0.92,
+  "loop": true
+ },
+ "horror_stinger": {
+  "file": "assets/sfx/horror_stinger.ogg",
+  "cat": "horror",
+  "dur": 3.93
+ },
+ "kaffeemaschine": {
+  "file": "assets/sfx/kaffeemaschine.ogg",
+  "cat": "welt",
+  "dur": 3.92,
+  "loop": true
+ },
+ "kamera": {
+  "file": "assets/sfx/kamera.ogg",
+  "cat": "ui",
+  "dur": 0.19
+ },
+ "kasse_piep": {
+  "file": "assets/sfx/kasse_piep.ogg",
+  "cat": "welt",
+  "dur": 0.13
+ },
+ "kette_reisst": {
+  "file": "assets/sfx/kette_reisst.ogg",
+  "cat": "welt",
+  "dur": 1.301
+ },
+ "klatsche": {
+  "file": "assets/sfx/klatsche.ogg",
+  "cat": "meme",
+  "dur": 0.301
+ },
+ "kratzer": {
+  "file": "assets/sfx/kratzer.ogg",
+  "cat": "meme",
+  "dur": 0.45
+ },
+ "kuehlschrank": {
+  "file": "assets/sfx/kuehlschrank.ogg",
+  "cat": "welt",
+  "dur": 3.92,
+  "loop": true
+ },
+ "kuehlschrank_auf": {
+  "file": "assets/sfx/kuehlschrank_auf.ogg",
+  "cat": "welt",
+  "dur": 0.5
+ },
+ "lacher": {
+  "file": "assets/sfx/lacher.ogg",
+  "cat": "meme",
+  "dur": 4.2,
+  "src": "cc0"
+ },
+ "lacher_synth": {
+  "file": "assets/sfx/lacher_synth.ogg",
+  "cat": "meme",
+  "dur": 3.164
+ },
+ "laser": {
+  "file": "assets/sfx/laser.ogg",
+  "cat": "meme",
+  "dur": 0.35
+ },
+ "lobby_join": {
+  "file": "assets/sfx/lobby_join.ogg",
+  "cat": "ui",
+  "dur": 2.553
+ },
+ "metallrohr": {
+  "file": "assets/sfx/metallrohr.ogg",
+  "cat": "meme",
+  "dur": 3.179
+ },
+ "mikro_klopfen": {
+  "file": "assets/sfx/mikro_klopfen.ogg",
+  "cat": "welt",
+  "dur": 1.335
+ },
+ "mikro_rumpeln": {
+  "file": "assets/sfx/mikro_rumpeln.ogg",
+  "cat": "welt",
+  "dur": 3.92,
+  "loop": true
+ },
+ "mikrowelle_ping": {
+  "file": "assets/sfx/mikrowelle_ping.ogg",
+  "cat": "welt",
+  "dur": 1.84
+ },
+ "neon_summen": {
+  "file": "assets/sfx/neon_summen.ogg",
+  "cat": "welt",
+  "dur": 3.92,
+  "loop": true
+ },
+ "notification": {
+  "file": "assets/sfx/notification.ogg",
+  "cat": "ui",
+  "dur": 1.678
+ },
+ "papier_knuellen": {
+  "file": "assets/sfx/papier_knuellen.ogg",
+  "cat": "welt",
+  "dur": 1.007
+ },
+ "phonk_hit": {
+  "file": "assets/sfx/phonk_hit.ogg",
+  "cat": "meme",
+  "dur": 1.32
+ },
+ "platsch": {
+  "file": "assets/sfx/platsch.ogg",
+  "cat": "meme",
+  "dur": 1.334
+ },
+ "platsch_fern": {
+  "file": "assets/sfx/platsch_fern.ogg",
+  "cat": "welt",
+  "dur": 1.779
+ },
+ "popup": {
+  "file": "assets/sfx/popup.ogg",
+  "cat": "ui",
+  "dur": 0.818
+ },
+ "portal_wind": {
+  "file": "assets/sfx/portal_wind.ogg",
+  "cat": "welt",
+  "dur": 5.92,
+  "loop": true
+ },
+ "punch": {
+  "file": "assets/sfx/punch.ogg",
+  "cat": "meme",
+  "dur": 0.6
+ },
+ "richtig_ding": {
+  "file": "assets/sfx/richtig_ding.ogg",
+  "cat": "meme",
+  "dur": 2.108
+ },
+ "riesen_crash": {
+  "file": "assets/sfx/riesen_crash.ogg",
+  "cat": "meme",
+  "dur": 3.702
+ },
+ "riser": {
+  "file": "assets/sfx/riser.ogg",
+  "cat": "meme",
+  "dur": 3.787
+ },
+ "sad_trombone": {
+  "file": "assets/sfx/sad_trombone.ogg",
+  "cat": "meme",
+  "dur": 2.15
+ },
+ "schritt_beton": {
+  "file": "assets/sfx/schritt_beton.ogg",
+  "cat": "welt",
+  "dur": 0.87
+ },
+ "schritt_fliese": {
+  "file": "assets/sfx/schritt_fliese.ogg",
+  "cat": "welt",
+  "dur": 0.2
+ },
+ "schritt_holz": {
+  "file": "assets/sfx/schritt_holz.ogg",
+  "cat": "welt",
+  "dur": 0.25
+ },
+ "schritt_quietsch": {
+  "file": "assets/sfx/schritt_quietsch.ogg",
+  "cat": "welt",
+  "dur": 0.27
+ },
+ "schritt_teppich": {
+  "file": "assets/sfx/schritt_teppich.ogg",
+  "cat": "welt",
+  "dur": 0.139
+ },
+ "schritt_wolke": {
+  "file": "assets/sfx/schritt_wolke.ogg",
+  "cat": "welt",
+  "dur": 0.369
+ },
+ "schublade": {
+  "file": "assets/sfx/schublade.ogg",
+  "cat": "welt",
+  "dur": 0.49
+ },
+ "schuss": {
+  "file": "assets/sfx/schuss.ogg",
+  "cat": "meme",
+  "dur": 2,
+  "src": "cc0"
+ },
+ "schuss_klein": {
+  "file": "assets/sfx/schuss_klein.ogg",
+  "cat": "meme",
+  "dur": 2,
+  "src": "cc0"
+ },
+ "schuss_synth": {
+  "file": "assets/sfx/schuss_synth.ogg",
+  "cat": "meme",
+  "dur": 2.235
+ },
+ "sirene": {
+  "file": "assets/sfx/sirene.ogg",
+  "cat": "welt",
+  "dur": 5.827
+ },
+ "slide_hoch": {
+  "file": "assets/sfx/slide_hoch.ogg",
+  "cat": "meme",
+  "dur": 0.7
+ },
+ "slide_runter": {
+  "file": "assets/sfx/slide_runter.ogg",
+  "cat": "meme",
+  "dur": 0.7
+ },
+ "sparkle": {
+  "file": "assets/sfx/sparkle.ogg",
+  "cat": "ui",
+  "dur": 2.186
+ },
+ "spuelung": {
+  "file": "assets/sfx/spuelung.ogg",
+  "cat": "welt",
+  "dur": 4.504
+ },
+ "stecker_zieh": {
+  "file": "assets/sfx/stecker_zieh.ogg",
+  "cat": "welt",
+  "dur": 1.248
+ },
+ "steeldrum_jingle": {
+  "file": "assets/sfx/steeldrum_jingle.ogg",
+  "cat": "welt",
+  "dur": 2.603
+ },
+ "stempel": {
+  "file": "assets/sfx/stempel.ogg",
+  "cat": "welt",
+  "dur": 0.32
+ },
+ "stempel_knall": {
+  "file": "assets/sfx/stempel_knall.ogg",
+  "cat": "welt",
+  "dur": 2.236
+ },
+ "strom_aus": {
+  "file": "assets/sfx/strom_aus.ogg",
+  "cat": "welt",
+  "dur": 1.6
+ },
+ "taube_gurr": {
+  "file": "assets/sfx/taube_gurr.ogg",
+  "cat": "welt",
+  "dur": 1.57
+ },
+ "tauben_gurr_riesig": {
+  "file": "assets/sfx/tauben_gurr_riesig.ogg",
+  "cat": "meme",
+  "dur": 10.894
+ },
+ "tippen": {
+  "file": "assets/sfx/tippen.ogg",
+  "cat": "ui",
+  "dur": 1.587
+ },
+ "toaster_pling": {
+  "file": "assets/sfx/toaster_pling.ogg",
+  "cat": "welt",
+  "dur": 1.48
+ },
+ "trommelwirbel": {
+  "file": "assets/sfx/trommelwirbel.ogg",
+  "cat": "meme",
+  "dur": 4.759
+ },
+ "tuer_auf": {
+  "file": "assets/sfx/tuer_auf.ogg",
+  "cat": "welt",
+  "dur": 0.713
+ },
+ "tuer_knall": {
+  "file": "assets/sfx/tuer_knall.ogg",
+  "cat": "welt",
+  "dur": 1.768
+ },
+ "tuer_knarz": {
+  "file": "assets/sfx/tuer_knarz.ogg",
+  "cat": "horror",
+  "dur": 2.7,
+  "src": "cc0"
+ },
+ "tuer_knarz_synth": {
+  "file": "assets/sfx/tuer_knarz_synth.ogg",
+  "cat": "horror",
+  "dur": 2.363
+ },
+ "tuer_zu": {
+  "file": "assets/sfx/tuer_zu.ogg",
+  "cat": "welt",
+  "dur": 0.406
+ },
+ "tuerklingel": {
+  "file": "assets/sfx/tuerklingel.ogg",
+  "cat": "welt",
+  "dur": 2.882
+ },
+ "tusch": {
+  "file": "assets/sfx/tusch.ogg",
+  "cat": "meme",
+  "dur": 2.336
+ },
+ "ui_back": {
+  "file": "assets/sfx/ui_back.ogg",
+  "cat": "ui",
+  "dur": 0.14
+ },
+ "ui_click": {
+  "file": "assets/sfx/ui_click.ogg",
+  "cat": "ui",
+  "dur": 0.04
+ },
+ "ui_hover": {
+  "file": "assets/sfx/ui_hover.ogg",
+  "cat": "ui",
+  "dur": 0.05
+ },
+ "umfall_dumpf": {
+  "file": "assets/sfx/umfall_dumpf.ogg",
+  "cat": "welt",
+  "dur": 0.62
+ },
+ "vine_zoom": {
+  "file": "assets/sfx/vine_zoom.ogg",
+  "cat": "meme",
+  "dur": 0.8
+ },
+ "voegel_morgen": {
+  "file": "assets/sfx/voegel_morgen.ogg",
+  "cat": "welt",
+  "dur": 7.92,
+  "loop": true
+ },
+ "vorhang_auf": {
+  "file": "assets/sfx/vorhang_auf.ogg",
+  "cat": "welt",
+  "dur": 1.1
+ },
+ "wasser_giessen": {
+  "file": "assets/sfx/wasser_giessen.ogg",
+  "cat": "welt",
+  "dur": 2
+ },
+ "whoosh": {
+  "file": "assets/sfx/whoosh.ogg",
+  "cat": "ui",
+  "dur": 0.5
+ },
+ "zensur_piep": {
+  "file": "assets/sfx/zensur_piep.ogg",
+  "cat": "meme",
+  "dur": 0.6
+ }
+}
